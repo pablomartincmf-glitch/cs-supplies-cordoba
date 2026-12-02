@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CS_Supplies - Córdoba</title>
     <link rel="icon" href="logo/CS_Supplies.png" type="image/png">
+    <!-- Tailwind CSS para un diseño moderno y responsive -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* Estilos personalizados suaves */
@@ -150,15 +151,16 @@
         </div>
     </div>
 
-    <!-- Pie de página -->
-    <footer class="bg-white border-t border-gray-200 mt-12 py-6 text-center text-sm text-gray-500">
-        <p class="mt-1">
-            Cualquier duda o consulta, escribinos a 
-            <a href="mailto:contacto@cssupplies.com.ar?subject=Consulta%20desde%20CS_Supplies" class="text-blue-600 hover:underline font-medium">
-                contacto@cssupplies.com.ar
-            </a>
-        </p>
-        <div class="mt-2">
+    <!-- Pie de página fijo en la parte inferior -->
+    <footer class="bg-white/95 backdrop-blur-sm border-t border-gray-200 sticky bottom-0 z-10 py-3 px-4 text-center text-xs sm:text-sm text-gray-500 shadow-[0_-2px_10px_rgba(0,0,0,0.03)]">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5">
+            <p class="hidden md:block text-xs text-gray-400">Actualizado automáticamente desde nuestro inventario.</p>
+            <p>
+                Cualquier duda o consulta, escribinos a 
+                <a href="mailto:contacto@cssupplies.com.ar?subject=Consulta%20desde%20CS_Supplies" class="text-blue-600 hover:underline font-medium">
+                    contacto@cssupplies.com.ar
+                </a>
+            </p>
             <a href="vendidos.html" class="text-xs text-gray-400 hover:text-gray-600 transition-colors">
                 Acceso Administración
             </a>
