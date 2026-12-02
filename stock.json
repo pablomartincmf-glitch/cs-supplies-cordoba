@@ -2,7 +2,7 @@
   {
     "Nro": 6,
     "Fecha Public": "19/08/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coca Cola",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "25/08/2026",
@@ -17,7 +17,7 @@
   {
     "Nro": 17,
     "Fecha Public": "25/08/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Pepsi cola",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "25/08/2026",
@@ -32,7 +32,7 @@
   {
     "Nro": 19,
     "Fecha Public": "21/08/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coke King",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "25/08/2026",
@@ -47,7 +47,7 @@
   {
     "Nro": 12,
     "Fecha Public": "27/08/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coke",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "27/08/2026",
@@ -62,7 +62,7 @@
   {
     "Nro": 18,
     "Fecha Public": "27/08/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Orange Soda",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "27/08/2026",
@@ -77,7 +77,7 @@
   {
     "Nro": 117,
     "Fecha Public": "03/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Pepsi Cola",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/08/2026",
@@ -92,7 +92,7 @@
   {
     "Nro": 118,
     "Fecha Public": "03/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho SevenUp",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/08/2026",
@@ -107,7 +107,7 @@
   {
     "Nro": 9,
     "Fecha Public": "28/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Grapette",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "28/08/2026",
@@ -122,7 +122,7 @@
   {
     "Nro": 10,
     "Fecha Public": "28/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Bubble Up",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "28/08/2026",
@@ -137,7 +137,7 @@
   {
     "Nro": 11,
     "Fecha Public": "28/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Dixi",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "28/08/2026",
@@ -152,7 +152,7 @@
   {
     "Nro": 40,
     "Fecha Public": "30/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "4 chapas sin coronar - Cerveza Independencia",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "30/08/2026",
@@ -167,7 +167,7 @@
   {
     "Nro": 41,
     "Fecha Public": "30/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "3 chapas sin coronar - Cerveza Bierlife",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "30/08/2026",
@@ -182,7 +182,7 @@
   {
     "Nro": 42,
     "Fecha Public": "30/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "4 chapas sin coronar - Varias cervecerias artesanales",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "30/08/2026",
@@ -197,7 +197,7 @@
   {
     "Nro": 43,
     "Fecha Public": "30/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "3 chapas sin coronar - variadas",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "30/08/2026",
@@ -212,7 +212,7 @@
   {
     "Nro": 44,
     "Fecha Public": "30/06/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "3 chapas sin coronar - Genericas Argentinas",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "30/08/2026",
@@ -227,7 +227,7 @@
   {
     "Nro": 114,
     "Fecha Public": "03/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Sprite",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "03/09/2026",
@@ -242,7 +242,7 @@
   {
     "Nro": 4,
     "Fecha Public": "09/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Crystal ginger Ale",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "10/09/2026",
@@ -257,7 +257,7 @@
   {
     "Nro": 7,
     "Fecha Public": "04/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Patio Orange",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "10/09/2026",
@@ -272,7 +272,7 @@
   {
     "Nro": 16,
     "Fecha Public": "09/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Crystal Cherry",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "10/09/2026",
@@ -287,7 +287,7 @@
   {
     "Nro": 20,
     "Fecha Public": "09/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Liner Crystal Club",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "10/09/2026",
@@ -302,7 +302,7 @@
   {
     "Nro": 126,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Qatar. 1 riyal 2022  - Mundial de futbol Qatar 2022  - Trofeo",
     "Precio Publicado": " $12,60 ",
     "Fecha Venta": "16/09/2026",
@@ -317,7 +317,7 @@
   {
     "Nro": 126,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Qatar. 1 riyal 2022  - Mundial de futbol Qatar 2022  - Trofeo",
     "Precio Publicado": " $12,60 ",
     "Fecha Venta": "16/09/2026",
@@ -332,7 +332,7 @@
   {
     "Nro": 127,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Qatar. 1 riyal 2022  - Mundial de futbol Qatar 2022  - Emblema",
     "Precio Publicado": " $12,60 ",
     "Fecha Venta": "16/09/2026",
@@ -347,7 +347,7 @@
   {
     "Nro": 127,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Qatar. 1 riyal 2022  - Mundial de futbol Qatar 2022  - Emblema",
     "Precio Publicado": " $12,60 ",
     "Fecha Venta": "16/09/2026",
@@ -362,7 +362,7 @@
   {
     "Nro": 187,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Union Sovietica. 10 kopeks 1923   - Y# 80",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "18/09/2026",
@@ -377,7 +377,7 @@
   {
     "Nro": 136,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 25 colones 2023 Provincia de Heredia",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "18/09/2026",
@@ -392,7 +392,7 @@
   {
     "Nro": 137,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Bosque de Manglar. Cangrejo de Manglar",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "18/09/2026",
@@ -407,7 +407,7 @@
   {
     "Nro": 138,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Paramo. Conejo costarricense",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "18/09/2026",
@@ -422,7 +422,7 @@
   {
     "Nro": 139,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Bosque Seco Tropical. Abaniquillo Sedoso",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "18/09/2026",
@@ -437,7 +437,7 @@
   {
     "Nro": 147,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Armenia. Serie 30 A�os moneda nacional 2023 (10, 20, 50, 100, 200, 500 Dram)",
     "Precio Publicado": " $18,40 ",
     "Fecha Venta": "18/09/2026",
@@ -452,7 +452,7 @@
   {
     "Nro": 38,
     "Fecha Public": "08/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018, KM Y# 1835 � Mundial - Copa",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "08/09/2026",
@@ -467,7 +467,7 @@
   {
     "Nro": 107,
     "Fecha Public": "09/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Crystal cherry soda",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "10/09/2026",
@@ -482,7 +482,7 @@
   {
     "Nro": 125,
     "Fecha Public": "10/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Chuk Ker",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "10/09/2026",
@@ -497,7 +497,7 @@
   {
     "Nro": 119,
     "Fecha Public": "09/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Kamensk-Uralsky",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -512,7 +512,7 @@
   {
     "Nro": 120,
     "Fecha Public": "12/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Penza",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -527,7 +527,7 @@
   {
     "Nro": 121,
     "Fecha Public": "12/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Komsomolsk del Amur",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -542,7 +542,7 @@
   {
     "Nro": 122,
     "Fecha Public": "12/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Magadan",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -557,7 +557,7 @@
   {
     "Nro": 123,
     "Fecha Public": "12/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Barnaul",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -572,7 +572,7 @@
   {
     "Nro": 124,
     "Fecha Public": "12/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Krasnoyarsk",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "12/09/2026",
@@ -587,7 +587,7 @@
   {
     "Nro": 25,
     "Fecha Public": "13/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Kirov",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "13/09/2026",
@@ -602,7 +602,7 @@
   {
     "Nro": 26,
     "Fecha Public": "13/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026, Kolomna",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "13/09/2026",
@@ -617,7 +617,7 @@
   {
     "Nro": 29,
     "Fecha Public": "13/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Union Sovietica 1 rublo 1965, KM Y#135",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "13/09/2026",
@@ -632,7 +632,7 @@
   {
     "Nro": 30,
     "Fecha Public": "13/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 Rublos 2011 - Malgobek - KM Y# 1318",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "13/09/2026",
@@ -647,7 +647,7 @@
   {
     "Nro": 128,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -662,7 +662,7 @@
   {
     "Nro": 128,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -677,7 +677,7 @@
   {
     "Nro": 128,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -692,7 +692,7 @@
   {
     "Nro": 128,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -707,7 +707,7 @@
   {
     "Nro": 129,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -722,7 +722,7 @@
   {
     "Nro": 129,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -737,7 +737,7 @@
   {
     "Nro": 129,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -752,7 +752,7 @@
   {
     "Nro": 129,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -767,7 +767,7 @@
   {
     "Nro": 130,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -782,7 +782,7 @@
   {
     "Nro": 130,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -797,7 +797,7 @@
   {
     "Nro": 130,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -812,7 +812,7 @@
   {
     "Nro": 130,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -827,7 +827,7 @@
   {
     "Nro": 131,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -842,7 +842,7 @@
   {
     "Nro": 131,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -857,7 +857,7 @@
   {
     "Nro": 131,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -872,7 +872,7 @@
   {
     "Nro": 131,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -887,7 +887,7 @@
   {
     "Nro": 132,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -902,7 +902,7 @@
   {
     "Nro": 132,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -917,7 +917,7 @@
   {
     "Nro": 132,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -932,7 +932,7 @@
   {
     "Nro": 132,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -947,7 +947,7 @@
   {
     "Nro": 133,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -962,7 +962,7 @@
   {
     "Nro": 133,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -977,7 +977,7 @@
   {
     "Nro": 133,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -992,7 +992,7 @@
   {
     "Nro": 133,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "15/09/2026",
@@ -1007,7 +1007,7 @@
   {
     "Nro": 146,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Bielorrusia. Serie completa de 8 valores (1, 2, 5, 10, 20, 50 kopeks, 1 y 2 rublos) - KM 561 a 568",
     "Precio Publicado": " $5,00 ",
     "Fecha Venta": "16/09/2026",
@@ -1022,7 +1022,7 @@
   {
     "Nro": 143,
     "Fecha Public": "20/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Qatar y Dubai. 1 dirham 1966   - KM# 1",
     "Precio Publicado": " $9,00 ",
     "Fecha Venta": "20/09/2026",
@@ -1037,7 +1037,7 @@
   {
     "Nro": 164,
     "Fecha Public": "22/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 200 escudos 1993  Espingarda - KM# 666",
     "Precio Publicado": " $5,00 ",
     "Fecha Venta": "22/09/2026",
@@ -1052,7 +1052,7 @@
   {
     "Nro": 167,
     "Fecha Public": "22/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 200 escudos 1992  Juegos Olimpicos Barcelona 1992 - KM# 662",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "22/09/2026",
@@ -1067,7 +1067,7 @@
   {
     "Nro": 180,
     "Fecha Public": "24/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2013 G Tratado del Eliseo - KM# 315",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "24/09/2026",
@@ -1082,7 +1082,7 @@
   {
     "Nro": 181,
     "Fecha Public": "24/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2015 D Reunificacion de Alemania - KM# 337",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "24/09/2026",
@@ -1097,7 +1097,7 @@
   {
     "Nro": 183,
     "Fecha Public": "24/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2018 A Helmut Schmidt - KM# 366",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "24/09/2026",
@@ -1112,7 +1112,7 @@
   {
     "Nro": 184,
     "Fecha Public": "24/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2019 G Caida del Muro de Berlin - KM# 429",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "24/09/2026",
@@ -1127,7 +1127,7 @@
   {
     "Nro": 160,
     "Fecha Public": "25/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Dinamarca. 1 skilling rigsmont 1856   - KM# 763",
     "Precio Publicado": " $5,00 ",
     "Fecha Venta": "25/09/2026",
@@ -1142,7 +1142,7 @@
   {
     "Nro": 162,
     "Fecha Public": "26/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 200 escudos 2000  Olimpiadas Sidney 2000 - KM# 726",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "26/09/2026",
@@ -1157,7 +1157,7 @@
   {
     "Nro": 128,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1172,7 +1172,7 @@
   {
     "Nro": 129,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1187,7 +1187,7 @@
   {
     "Nro": 130,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1202,7 +1202,7 @@
   {
     "Nro": 131,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1217,7 +1217,7 @@
   {
     "Nro": 132,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1232,7 +1232,7 @@
   {
     "Nro": 133,
     "Fecha Public": "27/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "27/09/2026",
@@ -1247,7 +1247,7 @@
   {
     "Nro": 144,
     "Fecha Public": "29/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Creta. 10 lepta 1900 Reverso Moneda - KM# 4",
     "Precio Publicado": " $13,30 ",
     "Fecha Venta": "29/09/2026",
@@ -1262,7 +1262,7 @@
   {
     "Nro": 148,
     "Fecha Public": "01/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Albania. 1 lek 1930   - KM# 5",
     "Precio Publicado": " $8,80 ",
     "Fecha Venta": "01/10/2026",
@@ -1277,7 +1277,7 @@
   {
     "Nro": 134,
     "Fecha Public": "16/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Andorra. 1 centimo 2002 Carlomagno - KM# 176",
     "Precio Publicado": " $2,70 ",
     "Fecha Venta": "03/10/2026",
@@ -1292,7 +1292,7 @@
   {
     "Nro": 175,
     "Fecha Public": "03/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Nawanagar. 1 Dokdo Fecha a investigar entre 1671-1899 - 6,6 gr",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "03/10/2026",
@@ -1307,7 +1307,7 @@
   {
     "Nro": 31,
     "Fecha Public": "16/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Union Sovietica. 1 rublo 1967, KM Y# 140",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "16/10/2026",
@@ -1322,7 +1322,7 @@
   {
     "Nro": 37,
     "Fecha Public": "16/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Imperio Ruso. 2 kopeks 1914, KM Y#10",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "16/10/2026",
@@ -1337,7 +1337,7 @@
   {
     "Nro": 39,
     "Fecha Public": "19/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018, KM Y# 1834 � Mundial - Mascota",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "19/10/2026",
@@ -1352,7 +1352,7 @@
   {
     "Nro": 225,
     "Fecha Public": "19/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 Rublos 2018 - FIFA 2018 - Logo",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "19/10/2026",
@@ -1367,7 +1367,7 @@
   {
     "Nro": 171,
     "Fecha Public": "15/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "L�wenstein-Wertheim-Rochefort. Double tournois 1633",
     "Precio Publicado": " $20,00 ",
     "Fecha Venta": "15/09/2026",
@@ -1382,7 +1382,7 @@
   {
     "Nro": 150,
     "Fecha Public": "04/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Imperio Austro-Hungaro. 1 kreuzer 1885   - KM# 2187",
     "Precio Publicado": " $3,00 ",
     "Fecha Venta": "04/11/2026",
@@ -1397,7 +1397,7 @@
   {
     "Nro": 103,
     "Fecha Public": "29/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2020 P - Parque Nacional Samoa Americana",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "29/10/2026",
@@ -1412,7 +1412,7 @@
   {
     "Nro": 21,
     "Fecha Public": "02/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2009 - Northern Mariana Island, KM 466",
     "Precio Publicado": " $4,66 ",
     "Fecha Venta": "02/11/2026",
@@ -1427,7 +1427,7 @@
   {
     "Nro": 169,
     "Fecha Public": "26/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 100 escudos 1990  Navegacion Astronomica - KM# 649",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "26/09/2026",
@@ -1442,7 +1442,7 @@
   {
     "Nro": 170,
     "Fecha Public": "26/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 100 escudos 1987  Gil Eanes - KM# 639",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "26/09/2026",
@@ -1457,7 +1457,7 @@
   {
     "Nro": 177,
     "Fecha Public": "26/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "estado principesco a identificar. Posiblemente � Trambiyo de Kutch o Nawanagar. Peso 0,8gr (con menos desgaste deberia pesar 1,2 o 1,3 grs)",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "26/09/2026",
@@ -1472,7 +1472,7 @@
   {
     "Nro": 210,
     "Fecha Public": "21/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "africa Occidental (BCEAO). 100 Francs 2020",
     "Precio Publicado": " $1,33 ",
     "Fecha Venta": "21/10/2026",
@@ -1487,7 +1487,7 @@
   {
     "Nro": 220,
     "Fecha Public": "21/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Lesotho. 50 Lisente 2018, KM 65",
     "Precio Publicado": " $1,33 ",
     "Fecha Venta": "21/10/2026",
@@ -1502,7 +1502,7 @@
   {
     "Nro": 228,
     "Fecha Public": "18/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Zimbabwe. 2 Dollars 1997, KM 12",
     "Precio Publicado": " $2,67 ",
     "Fecha Venta": "18/10/2026",
@@ -1517,7 +1517,7 @@
   {
     "Nro": 32,
     "Fecha Public": "27/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Panama. 2,5 Centesimos 1973 - Asentamiento Rural. KM 32",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "27/10/2026",
@@ -1532,7 +1532,7 @@
   {
     "Nro": 156,
     "Fecha Public": "22/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Italia. 500 Liras 1961, KM 98",
     "Precio Publicado": " $20,00 ",
     "Fecha Venta": "22/10/2026",
@@ -1547,7 +1547,7 @@
   {
     "Nro": 224,
     "Fecha Public": "18/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Reino Unido. 1 Penny 1899, KM 790",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "18/10/2026",
@@ -1562,7 +1562,7 @@
   {
     "Nro": 154,
     "Fecha Public": "04/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 10 Cents 2026 P",
     "Precio Publicado": " $0,70 ",
     "Fecha Venta": "04/10/2026",
@@ -1577,7 +1577,7 @@
   {
     "Nro": 195,
     "Fecha Public": "04/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Lote. 2 rublso rusos + moneda de Burundi (Calao, KM 28)",
     "Precio Publicado": " $1,10 ",
     "Fecha Venta": "04/10/2026",
@@ -1592,7 +1592,7 @@
   {
     "Nro": 168,
     "Fecha Public": "05/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 100 escudos 1989  Azores - KM# 648",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "05/11/2026",
@@ -1607,7 +1607,7 @@
   {
     "Nro": 48,
     "Fecha Public": "15/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2019 P  - Frank Church�Rio del no retorno",
     "Precio Publicado": " $0,51 ",
     "Fecha Venta": "15/11/2026",
@@ -1622,7 +1622,7 @@
   {
     "Nro": 45,
     "Fecha Public": "02/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1/2 Dolar 1972, KM 203 - Eisenhower",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "25/11/2026",
@@ -1637,7 +1637,7 @@
   {
     "Nro": 102,
     "Fecha Public": "13/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2023 P - Maria Tallchief",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "25/11/2026",
@@ -1652,7 +1652,7 @@
   {
     "Nro": 128,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1667,7 +1667,7 @@
   {
     "Nro": 128,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1682,7 +1682,7 @@
   {
     "Nro": 128,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014  Polluela Elegante - KM# 26",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1697,7 +1697,7 @@
   {
     "Nro": 129,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1712,7 +1712,7 @@
   {
     "Nro": 129,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1727,7 +1727,7 @@
   {
     "Nro": 129,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Picozapato  - KM# 30",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1742,7 +1742,7 @@
   {
     "Nro": 130,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1757,7 +1757,7 @@
   {
     "Nro": 130,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1772,7 +1772,7 @@
   {
     "Nro": 130,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1787,7 +1787,7 @@
   {
     "Nro": 131,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1802,7 +1802,7 @@
   {
     "Nro": 131,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1817,7 +1817,7 @@
   {
     "Nro": 131,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1832,7 +1832,7 @@
   {
     "Nro": 132,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1847,7 +1847,7 @@
   {
     "Nro": 132,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1862,7 +1862,7 @@
   {
     "Nro": 132,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 aguila Coronada - KM# 25",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1877,7 +1877,7 @@
   {
     "Nro": 133,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1892,7 +1892,7 @@
   {
     "Nro": 133,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1907,7 +1907,7 @@
   {
     "Nro": 133,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Trompetero - KM# 28",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "26/11/2026",
@@ -1922,7 +1922,7 @@
   {
     "Nro": 71,
     "Fecha Public": "06/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 2 Bolivares 2012, PICK 88e",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "06/09/2026",
@@ -1937,7 +1937,7 @@
   {
     "Nro": 72,
     "Fecha Public": "06/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 10 Bolivares 2014, PICK 90e",
     "Precio Publicado": " $0,70 ",
     "Fecha Venta": "06/09/2026",
@@ -1952,7 +1952,7 @@
   {
     "Nro": 73,
     "Fecha Public": "06/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 20 Bolivares 2014, PICK 91g",
     "Precio Publicado": " $0,70 ",
     "Fecha Venta": "06/09/2026",
@@ -1967,7 +1967,7 @@
   {
     "Nro": 74,
     "Fecha Public": "06/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 50 Bolivares 2015, PICK 92k",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "06/09/2026",
@@ -1982,7 +1982,7 @@
   {
     "Nro": 75,
     "Fecha Public": "06/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 100 Bolivares 2015, PICK 93i",
     "Precio Publicado": " $0,80 ",
     "Fecha Venta": "06/09/2026",
@@ -1997,7 +1997,7 @@
   {
     "Nro": 55,
     "Fecha Public": "11/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Bulgaria. 50 Leva 1992, PICK 101a",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "11/09/2026",
@@ -2012,7 +2012,7 @@
   {
     "Nro": 57,
     "Fecha Public": "11/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Bulgaria. 20 Leva 1992, PICK 100a",
     "Precio Publicado": " $0,80 ",
     "Fecha Venta": "11/09/2026",
@@ -2027,7 +2027,7 @@
   {
     "Nro": 66,
     "Fecha Public": "11/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Rumania. 1000 Lei 1998, PICK 106",
     "Precio Publicado": " $0,80 ",
     "Fecha Venta": "11/09/2026",
@@ -2042,7 +2042,7 @@
   {
     "Nro": 24,
     "Fecha Public": "13/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018, KM Y# 1835 � Mundial - Logo",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "13/09/2026",
@@ -2057,7 +2057,7 @@
   {
     "Nro": 147,
     "Fecha Public": "18/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Armenia. Serie 30 A�os moneda nacional 2023 (10, 20, 50, 100, 200, 500 Dram)",
     "Precio Publicado": " $18,40 ",
     "Fecha Venta": "18/09/2026",
@@ -2072,7 +2072,7 @@
   {
     "Nro": 33,
     "Fecha Public": "01/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 Rublos 2015 - Kalach-na-Donu - KM Y# 1641",
     "Precio Publicado": " $1,40 ",
     "Fecha Venta": "19/09/2026",
@@ -2087,7 +2087,7 @@
   {
     "Nro": 196,
     "Fecha Public": "19/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Eslovaquia. 2 euros 2019  Milan Rastislav �tefanik",
     "Precio Publicado": " $6,50 ",
     "Fecha Venta": "19/09/2026",
@@ -2102,7 +2102,7 @@
   {
     "Nro": 197,
     "Fecha Public": "19/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Eslovaquia. 2 euros 2014  union Europea - KM# 134",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "19/09/2026",
@@ -2117,7 +2117,7 @@
   {
     "Nro": 198,
     "Fecha Public": "19/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Eslovenia. 2 euros 2020  Adam Bohori?",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "19/09/2026",
@@ -2132,7 +2132,7 @@
   {
     "Nro": 199,
     "Fecha Public": "19/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Eslovenia. 2 euros 2019  Universidad de Ljubljana",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "19/09/2026",
@@ -2147,7 +2147,7 @@
   {
     "Nro": 200,
     "Fecha Public": "19/09/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Eslovenia. 2 euros 2015  Castrum Emona",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "19/09/2026",
@@ -2162,7 +2162,7 @@
   {
     "Nro": 62,
     "Fecha Public": "23/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Hungria. 200 Forint 2004, PICK 187b",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "24/09/2026",
@@ -2177,7 +2177,7 @@
   {
     "Nro": 95,
     "Fecha Public": "01/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Liberia. 5 Dollars 2011, PICK 26f",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/10/2026",
@@ -2192,7 +2192,7 @@
   {
     "Nro": 106,
     "Fecha Public": "12/10/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coca Cola",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "12/10/2026",
@@ -2207,7 +2207,7 @@
   {
     "Nro": 76,
     "Fecha Public": "14/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 500 Bolivares 2017, PICK 94b",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "14/10/2026",
@@ -2222,7 +2222,7 @@
   {
     "Nro": 77,
     "Fecha Public": "14/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 1000 Bolivares 2017, PICK 95b",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "14/10/2026",
@@ -2237,7 +2237,7 @@
   {
     "Nro": 78,
     "Fecha Public": "14/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 2000 Bolivares 2016, PICK 96a",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "14/10/2026",
@@ -2252,7 +2252,7 @@
   {
     "Nro": 79,
     "Fecha Public": "14/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 5000 Bolivares 2017, PICK 97b",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "14/10/2026",
@@ -2267,7 +2267,7 @@
   {
     "Nro": 80,
     "Fecha Public": "14/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 10000 Bolivares 2016, PICK 98a",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "14/10/2026",
@@ -2282,7 +2282,7 @@
   {
     "Nro": 221,
     "Fecha Public": "18/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Reino Unido. 25 Pence 1977, KM 920 - Jubileo de Plata",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "18/10/2026",
@@ -2297,7 +2297,7 @@
   {
     "Nro": 176,
     "Fecha Public": "19/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Nawanagar. 1 Dokdo Fecha a investigar entre 1671-1899 - 7,3 gr",
     "Precio Publicado": " $9,00 ",
     "Fecha Venta": "19/10/2026",
@@ -2312,7 +2312,7 @@
   {
     "Nro": 49,
     "Fecha Public": "29/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2023 P  - Edith Kanaka?ole",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "29/10/2026",
@@ -2327,7 +2327,7 @@
   {
     "Nro": 50,
     "Fecha Public": "29/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2022 D  - Wilma Mankiller",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "29/10/2026",
@@ -2342,7 +2342,7 @@
   {
     "Nro": 173,
     "Fecha Public": "04/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 centavo 1887  Centimo Cabeza de indio - KM# 90a",
     "Precio Publicado": " $7,70 ",
     "Fecha Venta": "04/11/2026",
@@ -2357,7 +2357,7 @@
   {
     "Nro": 189,
     "Fecha Public": "16/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uruguay. 4 Centesimos 1869, KM 13 (Marca de ceca \"H\" - Birmingham)",
     "Precio Publicado": " $8,70 ",
     "Fecha Venta": "16/11/2026",
@@ -2372,7 +2372,7 @@
   {
     "Nro": 223,
     "Fecha Public": "17/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Reino Unido. 1 Penny 1903, KM 794",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "17/11/2026",
@@ -2387,7 +2387,7 @@
   {
     "Nro": 1,
     "Fecha Public": "13/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Squirt",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2402,7 +2402,7 @@
   {
     "Nro": 2,
     "Fecha Public": "13/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Hot and Kold",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2417,7 +2417,7 @@
   {
     "Nro": 3,
     "Fecha Public": "13/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho royal Punch",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2432,7 +2432,7 @@
   {
     "Nro": 5,
     "Fecha Public": "13/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Pepsi",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2447,7 +2447,7 @@
   {
     "Nro": 8,
     "Fecha Public": "13/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Birch beer",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2462,7 +2462,7 @@
   {
     "Nro": 13,
     "Fecha Public": "06/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Step'n",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2477,7 +2477,7 @@
   {
     "Nro": 14,
     "Fecha Public": "06/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho dodger grape",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2492,7 +2492,7 @@
   {
     "Nro": 15,
     "Fecha Public": "09/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Crystal Cream",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2507,7 +2507,7 @@
   {
     "Nro": 22,
     "Fecha Public": "19/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uruguay. 5 Nuevos Pesos 1975 - Movimiento Revolucionario, KM 65",
     "Precio Publicado": " $2,30 ",
     "Fecha Venta": "",
@@ -2522,7 +2522,7 @@
   {
     "Nro": 23,
     "Fecha Public": "18/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Bolivia. 50 Centavos 1902, KM 175.1",
     "Precio Publicado": " $28,00 ",
     "Fecha Venta": "",
@@ -2537,7 +2537,7 @@
   {
     "Nro": 27,
     "Fecha Public": "18/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1/2 Dollar 1941 D, KM 142 - Libertad Caminando",
     "Precio Publicado": " $37,00 ",
     "Fecha Venta": "",
@@ -2552,7 +2552,7 @@
   {
     "Nro": 28,
     "Fecha Public": "19/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Brasil. 1 Real 2024 - 30 Aniversario del Real",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -2567,7 +2567,7 @@
   {
     "Nro": 34,
     "Fecha Public": "16/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 Rublos 2011 - Primer Vuelo del Hombre al Espacio - KM Y# 1468",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -2582,7 +2582,7 @@
   {
     "Nro": 35,
     "Fecha Public": "09/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Imperio Ruso. 1/2 kopek 1912, KM Y# 48",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -2597,7 +2597,7 @@
   {
     "Nro": 36,
     "Fecha Public": "09/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Imperio Ruso. 1 kopek 1914, KM Y# 9",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -2612,7 +2612,7 @@
   {
     "Nro": 46,
     "Fecha Public": "18/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1/2 Dolar 1967, KM 202a - Kennedy Plata 0.400",
     "Precio Publicado": " $16,00 ",
     "Fecha Venta": "",
@@ -2627,7 +2627,7 @@
   {
     "Nro": 47,
     "Fecha Public": "19/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 Dolar 2007 P, KM 401 - George Washington",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -2642,7 +2642,7 @@
   {
     "Nro": 51,
     "Fecha Public": "23/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Espa�a. 50 Pesetas 1940, PICK 117",
     "Precio Publicado": " $10,00 ",
     "Fecha Venta": "",
@@ -2657,7 +2657,7 @@
   {
     "Nro": 52,
     "Fecha Public": "23/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Uzbekistan. 2000 Som 2021, PICK 87",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -2672,7 +2672,7 @@
   {
     "Nro": 53,
     "Fecha Public": "23/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Laos. 200 Kip 1988, PICK 31a",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2687,7 +2687,7 @@
   {
     "Nro": 54,
     "Fecha Public": "23/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Nepal. 10 Rupias 2017, PICK 77a",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2702,7 +2702,7 @@
   {
     "Nro": 56,
     "Fecha Public": "23/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Mauritania. 1000 Ouguiya 2014, PICK 19",
     "Precio Publicado": " $2,50 ",
     "Fecha Venta": "",
@@ -2717,7 +2717,7 @@
   {
     "Nro": 58,
     "Fecha Public": "19/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Butan. 10 Ngultrum 2013, PICK 29b",
     "Precio Publicado": " $1,80 ",
     "Fecha Venta": "",
@@ -2732,7 +2732,7 @@
   {
     "Nro": 59,
     "Fecha Public": "19/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Bulgaria. 5 Leva 1974, PICK 95b",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2747,7 +2747,7 @@
   {
     "Nro": 60,
     "Fecha Public": "23/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Laos. 10 Kip 1968, PICK 20a",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -2762,7 +2762,7 @@
   {
     "Nro": 61,
     "Fecha Public": "12/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Transnistria. 1 Rublo 2007, PICK 42",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "",
@@ -2777,7 +2777,7 @@
   {
     "Nro": 63,
     "Fecha Public": "28/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Bielorrusia. 100 Rublos 2000, PICK 26b",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2792,7 +2792,7 @@
   {
     "Nro": 64,
     "Fecha Public": "28/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Macedonia. 10 Denar 2018, PICK 25",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2807,7 +2807,7 @@
   {
     "Nro": 65,
     "Fecha Public": "28/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Macedonia. 50 Denar 2007, PICK 15",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2822,7 +2822,7 @@
   {
     "Nro": 67,
     "Fecha Public": "11/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Ucrania. 1 Grivna 2006, PICK 116a",
     "Precio Publicado": " $0,40 ",
     "Fecha Venta": "",
@@ -2837,7 +2837,7 @@
   {
     "Nro": 68,
     "Fecha Public": "04/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Yugoslavia. 50 Dinara 1968, PICK 83c",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -2852,7 +2852,7 @@
   {
     "Nro": 69,
     "Fecha Public": "04/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Peru. 50 Intis 1987, PICK 131b",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2867,7 +2867,7 @@
   {
     "Nro": 70,
     "Fecha Public": "28/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Zimbabwe. 500.000 Dollars 2008, PICK 76",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -2882,7 +2882,7 @@
   {
     "Nro": 81,
     "Fecha Public": "22/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 20000 Bolivares 2017, PICK 99c",
     "Precio Publicado": " $0,66 ",
     "Fecha Venta": "",
@@ -2897,7 +2897,7 @@
   {
     "Nro": 82,
     "Fecha Public": "22/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 100000 Bolivares 2017, PICK 100b.5",
     "Precio Publicado": " $0,66 ",
     "Fecha Venta": "",
@@ -2912,7 +2912,7 @@
   {
     "Nro": 83,
     "Fecha Public": "22/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 10 Bolivares 2018, PICK 103",
     "Precio Publicado": " $0,66 ",
     "Fecha Venta": "",
@@ -2927,7 +2927,7 @@
   {
     "Nro": 84,
     "Fecha Public": "22/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela. 500 Bolivares 2018, PICK 108b",
     "Precio Publicado": " $0,66 ",
     "Fecha Venta": "",
@@ -2942,7 +2942,7 @@
   {
     "Nro": 85,
     "Fecha Public": "22/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Venezuela 1 millon Bolivares 2020, PICK W114",
     "Precio Publicado": " $2,80 ",
     "Fecha Venta": "",
@@ -2957,7 +2957,7 @@
   {
     "Nro": 86,
     "Fecha Public": "28/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Rusia. 5 Rublos 1997, PICK 267",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -2972,7 +2972,7 @@
   {
     "Nro": 87,
     "Fecha Public": "02/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Uruguay. 10 Pesos 1998, PICK 81",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -2987,7 +2987,7 @@
   {
     "Nro": 88,
     "Fecha Public": "02/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Chile. 1000 Pesos 2019, PICK 161",
     "Precio Publicado": " $1,20 ",
     "Fecha Venta": "",
@@ -3002,7 +3002,7 @@
   {
     "Nro": 89,
     "Fecha Public": "27/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Guinea Bissau. 100 Pesos 1990, PICK 11",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -3017,7 +3017,7 @@
   {
     "Nro": 90,
     "Fecha Public": "27/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Guyana. 1 Dolar 1966, PICK 21f",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -3032,7 +3032,7 @@
   {
     "Nro": 91,
     "Fecha Public": "27/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Iran. 10000 rials 2019, PICK 159",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -3047,7 +3047,7 @@
   {
     "Nro": 92,
     "Fecha Public": "27/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Siria. 200 libras 2021, PICK no catalogado, numero de serie NO asciende",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -3062,7 +3062,7 @@
   {
     "Nro": 93,
     "Fecha Public": "27/11/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Sri Lanka. 20 Rupee 2021, PICK 123",
     "Precio Publicado": " $0,50 ",
     "Fecha Venta": "",
@@ -3077,7 +3077,7 @@
   {
     "Nro": 94,
     "Fecha Public": "02/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "Turquia. 5 liras 2009, PICK 222a",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -3092,7 +3092,7 @@
   {
     "Nro": 96,
     "Fecha Public": "03/09/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "China (Prov Hainan). 2 Fen 1949, PICK S1452",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -3107,7 +3107,7 @@
   {
     "Nro": 97,
     "Fecha Public": "02/10/2026",
-    "": "B",
+    "Tipo": "B",
     "Descripcion": "RD Congo. 50 Francs 2022, PICK 97",
     "Precio Publicado": " $1,40 ",
     "Fecha Venta": "",
@@ -3122,7 +3122,7 @@
   {
     "Nro": 98,
     "Fecha Public": "15/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2021 P - Cruzando el Delaware",
     "Precio Publicado": " $0,51 ",
     "Fecha Venta": "",
@@ -3137,7 +3137,7 @@
   {
     "Nro": 99,
     "Fecha Public": "15/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2016 P, KM 637 - Harpers Ferry",
     "Precio Publicado": " $0,51 ",
     "Fecha Venta": "",
@@ -3152,7 +3152,7 @@
   {
     "Nro": 100,
     "Fecha Public": "15/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2001 D, KM 318 - New York",
     "Precio Publicado": " $0,51 ",
     "Fecha Venta": "",
@@ -3167,7 +3167,7 @@
   {
     "Nro": 101,
     "Fecha Public": "15/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. Quarter 2003 D, KM 343 -  Illinois",
     "Precio Publicado": " $0,51 ",
     "Fecha Venta": "",
@@ -3182,7 +3182,7 @@
   {
     "Nro": 104,
     "Fecha Public": "18/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Argentina. 50 Centavos de Patacon 1883, KM 28",
     "Precio Publicado": " $67,00 ",
     "Fecha Venta": "",
@@ -3197,7 +3197,7 @@
   {
     "Nro": 105,
     "Fecha Public": "01/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Teem",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3212,7 +3212,7 @@
   {
     "Nro": 108,
     "Fecha Public": "01/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Pepsi con oxido",
     "Precio Publicado": " $0,80 ",
     "Fecha Venta": "",
@@ -3227,7 +3227,7 @@
   {
     "Nro": 109,
     "Fecha Public": "17/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Crystal Ginger Ale",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3242,7 +3242,7 @@
   {
     "Nro": 110,
     "Fecha Public": "17/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coca Cola Minnesota",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3257,7 +3257,7 @@
   {
     "Nro": 111,
     "Fecha Public": "17/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Pepsi Cola",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3272,7 +3272,7 @@
   {
     "Nro": 112,
     "Fecha Public": "17/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Bubble up",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3287,7 +3287,7 @@
   {
     "Nro": 113,
     "Fecha Public": "17/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Dodger Grape",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3302,7 +3302,7 @@
   {
     "Nro": 115,
     "Fecha Public": "07/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Teem",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3317,7 +3317,7 @@
   {
     "Nro": 116,
     "Fecha Public": "07/09/2026",
-    "": "T",
+    "Tipo": "T",
     "Descripcion": "Tapa corona con Corcho Coca Cola",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3332,7 +3332,7 @@
   {
     "Nro": 130,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Tantalo Africano - KM# 27",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3347,7 +3347,7 @@
   {
     "Nro": 131,
     "Fecha Public": "13/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Burundi. 5 francos 2014 Calao Terrestre Meridional - KM# 29",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -3362,7 +3362,7 @@
   {
     "Nro": 135,
     "Fecha Public": "16/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Paraguay. 20 Centavos 1900, KM 8",
     "Precio Publicado": " $8,00 ",
     "Fecha Venta": "",
@@ -3377,7 +3377,7 @@
   {
     "Nro": 136,
     "Fecha Public": "24/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 25 colones 2023 Provincia de Heredia",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -3392,7 +3392,7 @@
   {
     "Nro": 137,
     "Fecha Public": "24/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Bosque de Manglar. Cangrejo de Manglar",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -3407,7 +3407,7 @@
   {
     "Nro": 138,
     "Fecha Public": "24/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Paramo. Conejo costarricense",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -3422,7 +3422,7 @@
   {
     "Nro": 139,
     "Fecha Public": "24/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Bosque Seco Tropical. Abaniquillo Sedoso",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -3437,7 +3437,7 @@
   {
     "Nro": 140,
     "Fecha Public": "25/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2026 A Bremen, Casa del Clima",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3452,7 +3452,7 @@
   {
     "Nro": 141,
     "Fecha Public": "25/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2026 F Konrad Adenauer",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3467,7 +3467,7 @@
   {
     "Nro": 142,
     "Fecha Public": "25/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2025 F Reunificacion de Alemania",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3482,7 +3482,7 @@
   {
     "Nro": 145,
     "Fecha Public": "18/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Creta. 20 lepta 1900 - KM# 5",
     "Precio Publicado": " $14,00 ",
     "Fecha Venta": "",
@@ -3497,7 +3497,7 @@
   {
     "Nro": 149,
     "Fecha Public": "25/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Austria. 30 kreuzer 1807 B  - KM# 2149",
     "Precio Publicado": " $20,00 ",
     "Fecha Venta": "",
@@ -3512,7 +3512,7 @@
   {
     "Nro": 151,
     "Fecha Public": "09/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania (Notgelds). 20 peniques 1921  Sajonia. 19 mm - Men22# 27868.4",
     "Precio Publicado": " $13,30 ",
     "Fecha Venta": "",
@@ -3527,7 +3527,7 @@
   {
     "Nro": 152,
     "Fecha Public": "09/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania (Notgelds). 1 marco 1921  Sajonia - Men22# 27868.14",
     "Precio Publicado": " $15,00 ",
     "Fecha Venta": "",
@@ -3542,7 +3542,7 @@
   {
     "Nro": 153,
     "Fecha Public": "30/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Peru. Blister de Francisco Pizarro 2023",
     "Precio Publicado": " $6,00 ",
     "Fecha Venta": "",
@@ -3557,7 +3557,7 @@
   {
     "Nro": 155,
     "Fecha Public": "03/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 25 peniques 1909 D  - KM# 18",
     "Precio Publicado": " $16,00 ",
     "Fecha Venta": "",
@@ -3572,7 +3572,7 @@
   {
     "Nro": 157,
     "Fecha Public": "03/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Baden. 1 kreuzer 1862   - KM# 242",
     "Precio Publicado": " $20,00 ",
     "Fecha Venta": "",
@@ -3587,7 +3587,7 @@
   {
     "Nro": 158,
     "Fecha Public": "30/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Baviera. 2 peniques 1871   - KM# 857",
     "Precio Publicado": " $18,00 ",
     "Fecha Venta": "",
@@ -3602,7 +3602,7 @@
   {
     "Nro": 159,
     "Fecha Public": "03/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Dinamarca. � rigsbankskilling 1852   - KM# 753",
     "Precio Publicado": " $10,00 ",
     "Fecha Venta": "",
@@ -3617,7 +3617,7 @@
   {
     "Nro": 161,
     "Fecha Public": "30/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Hungria. 1 denar 1761   - KM# 375",
     "Precio Publicado": " $15,00 ",
     "Fecha Venta": "",
@@ -3632,7 +3632,7 @@
   {
     "Nro": 163,
     "Fecha Public": "04/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 2,5 Escudos 1945, KM 580",
     "Precio Publicado": " $6,70 ",
     "Fecha Venta": "",
@@ -3647,7 +3647,7 @@
   {
     "Nro": 165,
     "Fecha Public": "05/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 200 escudos 1991  Navegacion Hacia el Oeste - KM# 659",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3662,7 +3662,7 @@
   {
     "Nro": 166,
     "Fecha Public": "05/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Portugal. 200 escudos 1992  California - KM# 661",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3677,7 +3677,7 @@
   {
     "Nro": 172,
     "Fecha Public": "30/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Borneo Septentrional. 1 centavo 1886   - KM# 2",
     "Precio Publicado": " $25,00 ",
     "Fecha Venta": "",
@@ -3692,7 +3692,7 @@
   {
     "Nro": 174,
     "Fecha Public": "03/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Sajonia. 1 penique 1852   - KM# 1155",
     "Precio Publicado": " $10,00 ",
     "Fecha Venta": "",
@@ -3707,7 +3707,7 @@
   {
     "Nro": 178,
     "Fecha Public": "06/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2007 D Mecklemburg-Pomerania Occidental - KM# 260",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3722,7 +3722,7 @@
   {
     "Nro": 179,
     "Fecha Public": "25/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2012 F Baviera - KM# 305",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3737,7 +3737,7 @@
   {
     "Nro": 182,
     "Fecha Public": "16/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Panama. 1/10 Balboa 1953, KM 18 - Cincuentenario",
     "Precio Publicado": " $8,00 ",
     "Fecha Venta": "",
@@ -3752,7 +3752,7 @@
   {
     "Nro": 185,
     "Fecha Public": "25/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Alemania. 2 euros 2022 D Programa Erasmus - KM# 412",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3767,7 +3767,7 @@
   {
     "Nro": 186,
     "Fecha Public": "19/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Noruega. 10 ore 1917  - KM# 372",
     "Precio Publicado": " $9,00 ",
     "Fecha Venta": "",
@@ -3782,7 +3782,7 @@
   {
     "Nro": 188,
     "Fecha Public": "03/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Turquia. 1 Kurus 2022, serie de los Planetas (10 monedas)",
     "Precio Publicado": " $12,00 ",
     "Fecha Venta": "",
@@ -3797,7 +3797,7 @@
   {
     "Nro": 190,
     "Fecha Public": "16/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uruguay. 2 Centesimos 1869, KM 12 (Marca de ceca \"H\" - Birmingham)",
     "Precio Publicado": " $6,70 ",
     "Fecha Venta": "",
@@ -3812,7 +3812,7 @@
   {
     "Nro": 191,
     "Fecha Public": "19/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Mexico. 1 Peso 1960, KM 459 - Tepalcate",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3827,7 +3827,7 @@
   {
     "Nro": 192,
     "Fecha Public": "30/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Suecia. 1 corona 1962   - KM# 826",
     "Precio Publicado": " $12,00 ",
     "Fecha Venta": "",
@@ -3842,7 +3842,7 @@
   {
     "Nro": 193,
     "Fecha Public": "07/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Gabon. 100 francos 1971   - KM# 12",
     "Precio Publicado": " $23,00 ",
     "Fecha Venta": "",
@@ -3857,7 +3857,7 @@
   {
     "Nro": 194,
     "Fecha Public": "08/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Brasil. 20 Reis 1869, KM 474 (Variante RS.)",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3872,7 +3872,7 @@
   {
     "Nro": 201,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 5 cents 1945, ceca P, KM 192a",
     "Precio Publicado": " $2,60 ",
     "Fecha Venta": "",
@@ -3887,7 +3887,7 @@
   {
     "Nro": 202,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 5 cents 1944, ceca P, KM 192a",
     "Precio Publicado": " $2,60 ",
     "Fecha Venta": "",
@@ -3902,7 +3902,7 @@
   {
     "Nro": 203,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 5 cents 1943, ceca P, KM 192a",
     "Precio Publicado": " $2,60 ",
     "Fecha Venta": "",
@@ -3917,7 +3917,7 @@
   {
     "Nro": 204,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 5 cents 1942, ceca P, KM 192a",
     "Precio Publicado": " $2,60 ",
     "Fecha Venta": "",
@@ -3932,7 +3932,7 @@
   {
     "Nro": 205,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Fiji. 6 pence 1953, KM 19",
     "Precio Publicado": " $5,50 ",
     "Fecha Venta": "",
@@ -3947,7 +3947,7 @@
   {
     "Nro": 206,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Indias Orientales Neerlandesas. ? stuiver 1823, KM 286",
     "Precio Publicado": " $10,00 ",
     "Fecha Venta": "",
@@ -3962,7 +3962,7 @@
   {
     "Nro": 207,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Brasil. 100 cruzados 1988 - KM 610 - 100 aniversario de la abolicion de la esclavitud - Ni�o",
     "Precio Publicado": " $18,00 ",
     "Fecha Venta": "",
@@ -3977,7 +3977,7 @@
   {
     "Nro": 208,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Brasil. 5000 cruceiros 1992, KM 625 - 200 aniversario de la muerte de Tiradentes",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -3992,7 +3992,7 @@
   {
     "Nro": 209,
     "Fecha Public": "24/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Costa Rica. 50 colones 2023 Provincia de Guanacaste",
     "Precio Publicado": " $1,70 ",
     "Fecha Venta": "",
@@ -4007,7 +4007,7 @@
   {
     "Nro": 211,
     "Fecha Public": "17/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 Dollar 2009, ceca P, KM 450 - William Henry Harrison (1841)",
     "Precio Publicado": " $3,50 ",
     "Fecha Venta": "",
@@ -4022,7 +4022,7 @@
   {
     "Nro": 212,
     "Fecha Public": "28/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Panama. 1/4 Balboa 2017 - Justo Arosemena Quesada (Coloreada)",
     "Precio Publicado": " $3,00 ",
     "Fecha Venta": "",
@@ -4037,7 +4037,7 @@
   {
     "Nro": 213,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Sierra Leona. 5 Cents 2022 - Israel Olorunfeh Cole",
     "Precio Publicado": " $2,40 ",
     "Fecha Venta": "",
@@ -4052,7 +4052,7 @@
   {
     "Nro": 214,
     "Fecha Public": "06/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Bahamas. 25 Cents 2024 - \tBanco Central de Las Bahamas (Coloreada)",
     "Precio Publicado": " $7,40 ",
     "Fecha Venta": "",
@@ -4067,7 +4067,7 @@
   {
     "Nro": 215,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Cabo Verde. 250 Escudos 2013, KM 56 - 50� Aniversario - Organizacion de la Unidad Africana",
     "Precio Publicado": " $20,00 ",
     "Fecha Venta": "",
@@ -4082,7 +4082,7 @@
   {
     "Nro": 216,
     "Fecha Public": "28/10/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 Cent 1919, KM 132",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -4097,7 +4097,7 @@
   {
     "Nro": 217,
     "Fecha Public": "17/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 Cent 1920, KM 132",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -4112,7 +4112,7 @@
   {
     "Nro": 218,
     "Fecha Public": "17/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Estados Unidos. 1 Cent 1941, KM 132",
     "Precio Publicado": " $1,50 ",
     "Fecha Venta": "",
@@ -4127,7 +4127,7 @@
   {
     "Nro": 219,
     "Fecha Public": "17/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Italia. 100 Liras 1981, KM 108 - 100 aniversario - Academia Naval de Livorno",
     "Precio Publicado": " $1,30 ",
     "Fecha Venta": "",
@@ -4142,7 +4142,7 @@
   {
     "Nro": 222,
     "Fecha Public": "17/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Reino Unido. 50 Pence 1973, KM 918 - Entrada a la CEE",
     "Precio Publicado": " $2,20 ",
     "Fecha Venta": "",
@@ -4157,7 +4157,7 @@
   {
     "Nro": 226,
     "Fecha Public": "11/11/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Sierra Leona. 50 Cents 2022 - \tSalia Koroma",
     "Precio Publicado": " $4,00 ",
     "Fecha Venta": "",
@@ -4172,7 +4172,7 @@
   {
     "Nro": 227,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uruguay. 50 Centesimos 1917, KM 22",
     "Precio Publicado": " $30,00 ",
     "Fecha Venta": "",
@@ -4187,7 +4187,7 @@
   {
     "Nro": 229,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 1 afgani 2004   - KM# 1044",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4202,7 +4202,7 @@
   {
     "Nro": 229,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 1 afgani 2004   - KM# 1044",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4217,7 +4217,7 @@
   {
     "Nro": 229,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 1 afgani 2004   - KM# 1044",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4232,7 +4232,7 @@
   {
     "Nro": 229,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 1 afgani 2004   - KM# 1044",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -4247,7 +4247,7 @@
   {
     "Nro": 230,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 2 afganis 2004   - KM# 1045",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4262,7 +4262,7 @@
   {
     "Nro": 230,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 2 afganis 2004   - KM# 1045",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4277,7 +4277,7 @@
   {
     "Nro": 230,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 2 afganis 2004   - KM# 1045",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4292,7 +4292,7 @@
   {
     "Nro": 230,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 2 afganis 2004   - KM# 1045",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4307,7 +4307,7 @@
   {
     "Nro": 230,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 2 afganis 2004   - KM# 1045",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -4322,7 +4322,7 @@
   {
     "Nro": 231,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 5 afganis 2004   - KM# 1046",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4337,7 +4337,7 @@
   {
     "Nro": 231,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 5 afganis 2004   - KM# 1046",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4352,7 +4352,7 @@
   {
     "Nro": 231,
     "Fecha Public": "01/12/2026",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 5 afganis 2004   - KM# 1046",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "01/12/2026",
@@ -4367,7 +4367,7 @@
   {
     "Nro": 231,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Afganist�n. 5 afganis 2004   - KM# 1046",
     "Precio Publicado": " $1,00 ",
     "Fecha Venta": "",
@@ -4382,7 +4382,7 @@
   {
     "Nro": 232,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Lituania. 1 litas 2011  Campeonato Europeo de Baloncesto - KM# 177",
     "Precio Publicado": " $2,30 ",
     "Fecha Venta": "",
@@ -4397,7 +4397,7 @@
   {
     "Nro": 38,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018  FIFA 2018 - Copa - Y# 1835",
     "Precio Publicado": " $2,50 ",
     "Fecha Venta": "",
@@ -4412,7 +4412,7 @@
   {
     "Nro": 225,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018  FIFA 2018 - Logo",
     "Precio Publicado": " $2,50 ",
     "Fecha Venta": "",
@@ -4427,7 +4427,7 @@
   {
     "Nro": 39,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 25 rublos 2018  Mundial FIFA 2018 - Mascota - Y# 1834",
     "Precio Publicado": " $2,50 ",
     "Fecha Venta": "",
@@ -4442,7 +4442,7 @@
   {
     "Nro": 233,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Kirov",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4457,7 +4457,7 @@
   {
     "Nro": 234,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Komsomolsk del Amur",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4472,7 +4472,7 @@
   {
     "Nro": 235,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Krasnoyarsk",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4487,7 +4487,7 @@
   {
     "Nro": 236,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Magadan",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4502,7 +4502,7 @@
   {
     "Nro": 237,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Penza",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4517,7 +4517,7 @@
   {
     "Nro": 238,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Kolomna",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4532,7 +4532,7 @@
   {
     "Nro": 239,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Barnaul",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4547,7 +4547,7 @@
   {
     "Nro": 240,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Kamensk-Uralsky",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4562,7 +4562,7 @@
   {
     "Nro": 241,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Rusia. 10 rublos 2026  Rep�blica de Chuvasia",
     "Precio Publicado": " $3,50 ",
     "Fecha Venta": "",
@@ -4577,7 +4577,7 @@
   {
     "Nro": 242,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Zaporiyia",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4592,7 +4592,7 @@
   {
     "Nro": 243,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Jers�n",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4607,7 +4607,7 @@
   {
     "Nro": 244,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Chern�gov",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4622,7 +4622,7 @@
   {
     "Nro": 245,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Odesa",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4637,7 +4637,7 @@
   {
     "Nro": 246,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de J�rkov",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4652,7 +4652,7 @@
   {
     "Nro": 247,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Sumy",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4667,7 +4667,7 @@
   {
     "Nro": 248,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2026  �blast de Nicolaiev",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4682,7 +4682,7 @@
   {
     "Nro": 249,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  Guardia Nacional de Ucrania",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4697,7 +4697,7 @@
   {
     "Nro": 250,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  Servicio de estado de emergencia de Ucrania",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4712,7 +4712,7 @@
   {
     "Nro": 251,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  �blast de Donetsk",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4727,7 +4727,7 @@
   {
     "Nro": 252,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  Fuerzas de sistemas no tripulados",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4742,7 +4742,7 @@
   {
     "Nro": 253,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  Rep�blica Aut�noma de Crimea",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4757,7 +4757,7 @@
   {
     "Nro": 254,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2025  �blast de Lugansk",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4772,7 +4772,7 @@
   {
     "Nro": 255,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2024  Servicio de las Fuerzas Armadas de Ucrania",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4787,7 +4787,7 @@
   {
     "Nro": 256,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2024  Rama m�dica de las fuerzas armadas de Ucrania",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4802,7 +4802,7 @@
   {
     "Nro": 257,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2023  Comando de las Fuerzas Conjuntas",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4817,7 +4817,7 @@
   {
     "Nro": 258,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2023  Defensas A�reas",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4832,7 +4832,7 @@
   {
     "Nro": 259,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2023  Puente de la carretera Antonivka",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4847,7 +4847,7 @@
   {
     "Nro": 260,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2023  Fuerzas de apoyo",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4862,7 +4862,7 @@
   {
     "Nro": 261,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2022  Fuerzas de operaciones especiales",
     "Precio Publicado": " $2,70 ",
     "Fecha Venta": "",
@@ -4877,7 +4877,7 @@
   {
     "Nro": 262,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2022  Fuerzas de Defensa Territorial",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4892,7 +4892,7 @@
   {
     "Nro": 263,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Ucrania. 10 grivnas 2022  Fuerzas Navales Ucranianas",
     "Precio Publicado": " $2,70 ",
     "Fecha Venta": "",
@@ -4907,7 +4907,7 @@
   {
     "Nro": 264,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uzbekist�n. 200 so'm 2018",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "",
@@ -4922,7 +4922,7 @@
   {
     "Nro": 265,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uzbekist�n. 500 so'm 2018",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "",
@@ -4937,7 +4937,7 @@
   {
     "Nro": 266,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uzbekist�n. 100 so'm 2018",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "",
@@ -4952,7 +4952,7 @@
   {
     "Nro": 267,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uzbekist�n. 50 so'm 2018",
     "Precio Publicado": " $0,60 ",
     "Fecha Venta": "",
@@ -4967,7 +4967,7 @@
   {
     "Nro": 268,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Uzbekist�n. Set de 4 monedas (50, 100, 200 y 500 so'm) 2018",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
@@ -4982,7 +4982,7 @@
   {
     "Nro": 269,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Yemen. 20 riales 2006   - KM# 29a",
     "Precio Publicado": " $1,60 ",
     "Fecha Venta": "",
@@ -4997,7 +4997,7 @@
   {
     "Nro": 270,
     "Fecha Public": "",
-    "": "M",
+    "Tipo": "M",
     "Descripcion": "Yemen. 20 riales 2004 Bimet�lica  - KM# 29",
     "Precio Publicado": " $2,00 ",
     "Fecha Venta": "",
