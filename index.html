@@ -12,24 +12,26 @@
         .product-card:hover img { transform: scale(1.03); }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
 
     <!-- Encabezado y Buscador -->
     <header class="bg-white shadow-sm sticky top-0 z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <div>
+            <div class="flex items-center gap-3 text-center sm:text-left">
                 <img 
                     src="logo/CS_Supplies.png" 
                     alt="Logo CS_Supplies" 
                     class="h-12 w-auto object-contain rounded-lg"
-                    <svg class="w-5 h-5 text-gray-400 absolute left-3 top-2.5" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                    </svg>
-                <h1 class="text-2xl font-bold text-gray-900 tracking-tight">CS_Supplies - Córdoba</h1>
-                <p id="counterText" class="text-xs text-gray-500 mt-0.5"></p>
+                    onerror="this.style.display='none'"
+                >
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900 tracking-tight">CS_Supplies - Córdoba</h1>
+                    <p id="counterText" class="text-xs text-gray-500 mt-0.5"></p>
+                </div>
             </div>
 
-            <!-- Enlace a Acerca de mí -->
+            <div class="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+                <!-- Enlace a Acerca de mí -->
                 <a 
                     href="acerca.html" 
                     class="w-full sm:w-auto text-center text-sm font-medium text-gray-600 hover:text-blue-600 px-3 py-2 rounded-lg hover:bg-gray-100 transition-colors whitespace-nowrap"
@@ -37,8 +39,8 @@
                     Acerca de mí
                 </a>
 
-            <!-- Boton Whatsapp -->
-            <a 
+                <!-- Botón Whatsapp -->
+                <a 
                     href="https://wa.me/5493513998168?text=Buenos%20dias%2C%20me%20interesa%20el%20lote%20Nro%20" 
                     target="_blank" 
                     rel="noopener noreferrer"
@@ -50,23 +52,61 @@
                     <span>Contactar</span>
                 </a>
 
-            <!-- Barra de Búsqueda-->
-            <div class="w-full sm:w-80 relative">
-                <input 
-                    type="text" 
-                    id="searchInput" 
-                    placeholder="Buscar por Nro o descripción..." 
-                    class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm"
-                >
-                <svg class="w-5 h-5 text-gray-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                </svg>
+                <!-- Barra de Búsqueda -->
+                <div class="w-full sm:w-72 relative">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Buscar por Nro o descripción..." 
+                        class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm"
+                    >
+                    <svg class="w-5 h-5 text-gray-400 absolute left-3 top-2.5" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de Solapas (Categorías: Monedas, Billetes, Chapas) -->
+        <div class="border-t border-gray-200 bg-gray-50/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <nav class="flex space-x-2 sm:space-x-6 overflow-x-auto" aria-label="Categorías">
+                    <button 
+                        type="button"
+                        data-tab="M" 
+                        onclick="selectTab('M')"
+                        class="tab-btn whitespace-nowrap py-3 px-4 border-b-2 font-semibold text-sm transition-colors border-blue-600 text-blue-600 flex items-center gap-2 cursor-pointer"
+                    >
+                        <span>Monedas</span>
+                        <span id="count-M" class="bg-blue-100 text-blue-700 text-xs py-0.5 px-2 rounded-full">0</span>
+                    </button>
+
+                    <button 
+                        type="button"
+                        data-tab="B" 
+                        onclick="selectTab('B')"
+                        class="tab-btn whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm transition-colors border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 flex items-center gap-2 cursor-pointer"
+                    >
+                        <span>Billetes</span>
+                        <span id="count-B" class="bg-gray-200 text-gray-700 text-xs py-0.5 px-2 rounded-full">0</span>
+                    </button>
+
+                    <button 
+                        type="button"
+                        data-tab="C" 
+                        onclick="selectTab('C')"
+                        class="tab-btn whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm transition-colors border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 flex items-center gap-2 cursor-pointer"
+                    >
+                        <span>Chapas</span>
+                        <span id="count-C" class="bg-gray-200 text-gray-700 text-xs py-0.5 px-2 rounded-full">0</span>
+                    </button>
+                </nav>
             </div>
         </div>
     </header>
 
     <!-- Contenedor Principal -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow w-full">
         <!-- Mensaje de carga o error -->
         <div id="statusMessage" class="text-center py-12 text-gray-500">
             Cargando catálogo...
@@ -81,18 +121,31 @@
     <!-- Modal para ver imagen en grande -->
     <div id="imageModal" class="fixed inset-0 bg-black/80 z-50 hidden items-center justify-center p-4" onclick="closeModal()">
         <div class="relative max-w-4xl w-full bg-white rounded-xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
-            <button onclick="closeModal()" class="absolute top-3 right-3 bg-white/90 hover:bg-white text-gray-800 rounded-full p-2 shadow-md transition">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            <button onclick="closeModal()" aria-label="Cerrar" class="absolute top-3 right-3 bg-white/90 hover:bg-white text-gray-800 rounded-full p-2 shadow-md transition z-10">
+                <svg class="w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
             </button>
             <div class="bg-gray-100 flex items-center justify-center max-h-[75vh] overflow-hidden">
                 <img id="modalImg" src="" alt="Vista ampliada" class="max-h-[75vh] w-auto object-contain">
             </div>
-            <div class="p-4 bg-white flex justify-between items-center gap-4">
+            <div class="p-4 bg-white flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
                     <span id="modalNro" class="text-xs font-bold uppercase tracking-wider text-blue-600"></span>
                     <p id="modalDesc" class="text-gray-900 font-medium text-sm sm:text-base"></p>
                 </div>
-                <span id="modalPrice" class="text-xl font-bold text-gray-900 whitespace-nowrap"></span>
+                <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+                    <span id="modalPrice" class="text-xl font-bold text-gray-900 whitespace-nowrap"></span>
+                    <a 
+                        id="modalWhatsappBtn"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white text-sm font-medium px-4 py-2 rounded-lg shadow-sm transition-colors whitespace-nowrap"
+                    >
+                        <span>Consultar</span>
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -109,14 +162,71 @@
 
     <script>
         let availableProducts = [];
+        let activeTab = 'M'; // Solapa activa por defecto: Monedas ('M')
 
         // Función auxiliar para obtener la descripción sin importar problemas de codificación de la tilde
         function getDescripcion(item) {
             if (item["Descripción"] !== undefined) return item["Descripción"];
             if (item["Descripci\ufffdn"] !== undefined) return item["Descripci\ufffdn"];
-            // Busca cualquier clave que empiece con "Descripci"
             const descKey = Object.keys(item).find(k => k.toLowerCase().startsWith('descripci'));
             return descKey ? item[descKey] : 'Sin descripción';
+        }
+
+        // Obtiene el tipo de registro ('M', 'B', 'C') desde FIELD3 o columna equivalente
+        function getItemType(item) {
+            const rawType = item["FIELD3"] ?? item["Tipo"] ?? item["Categoria"] ?? item["Categoría"] ?? "";
+            return String(rawType).trim().toUpperCase();
+        }
+
+        // Filtra la lista según la pestaña seleccionada ('M', 'B' o 'C')
+        function filterByTab(products, tab) {
+            return products.filter(item => getItemType(item) === tab);
+        }
+
+        // Actualiza los contadores numéricos de cada solapa
+        function updateTabCounts() {
+            document.getElementById('count-M').textContent = filterByTab(availableProducts, 'M').length;
+            document.getElementById('count-B').textContent = filterByTab(availableProducts, 'B').length;
+            document.getElementById('count-C').textContent = filterByTab(availableProducts, 'C').length;
+        }
+
+        // Cambia la solapa activa y vuelve a aplicar el filtro
+        function selectTab(tab) {
+            activeTab = tab;
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                const isSelected = btn.getAttribute('data-tab') === tab;
+                const badge = btn.querySelector('span:last-child');
+
+                if (isSelected) {
+                    btn.classList.remove('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
+                    btn.classList.add('border-blue-600', 'text-blue-600', 'font-semibold');
+                    badge.classList.remove('bg-gray-200', 'text-gray-700');
+                    badge.classList.add('bg-blue-100', 'text-blue-700');
+                } else {
+                    btn.classList.remove('border-blue-600', 'text-blue-600', 'font-semibold');
+                    btn.classList.add('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
+                    badge.classList.remove('bg-blue-100', 'text-blue-700');
+                    badge.classList.add('bg-gray-200', 'text-gray-700');
+                }
+            });
+
+            applyFilters();
+        }
+
+        // Aplica tanto el filtro de solapa como el de texto de búsqueda
+        function applyFilters() {
+            const term = document.getElementById('searchInput').value.toLowerCase().trim();
+            const byTab = filterByTab(availableProducts, activeTab);
+
+            const filtered = byTab.filter(item => {
+                if (!term) return true;
+                const nroStr = String(item["Nro"] ?? '').toLowerCase();
+                const descStr = String(getDescripcion(item)).toLowerCase();
+                return nroStr.includes(term) || descStr.includes(term);
+            });
+
+            renderProducts(filtered);
         }
 
         // Función para cargar el archivo stock.json
@@ -152,6 +262,8 @@
                     return fechaVenta === undefined || fechaVenta === null || String(fechaVenta).trim() === "";
                 });
 
+                updateTabCounts();
+
                 if (availableProducts.length === 0) {
                     statusEl.textContent = "No hay artículos disponibles en este momento.";
                     return;
@@ -159,7 +271,19 @@
 
                 statusEl.classList.add('hidden');
                 gridEl.classList.remove('hidden');
-                renderProducts(availableProducts);
+
+                // Si Monedas ('M') no tiene artículos disponibles, abrir automáticamente la primera solapa con stock
+                if (filterByTab(availableProducts, 'M').length === 0) {
+                    if (filterByTab(availableProducts, 'B').length > 0) {
+                        selectTab('B');
+                        return;
+                    } else if (filterByTab(availableProducts, 'C').length > 0) {
+                        selectTab('C');
+                        return;
+                    }
+                }
+
+                applyFilters();
 
             } catch (error) {
                 console.error("Error cargando el stock:", error);
@@ -176,10 +300,11 @@
             const counterEl = document.getElementById('counterText');
             
             gridEl.innerHTML = '';
-            counterEl.textContent = `Mostrando ${products.length} artículo${products.length === 1 ? '' : 's'} disponible${products.length === 1 ? '' : 's'}`;
+            const tabLabels = { M: 'Monedas', B: 'Billetes', C: 'Chapas' };
+            counterEl.textContent = `${tabLabels[activeTab]}: ${products.length} artículo${products.length === 1 ? '' : 's'} disponible${products.length === 1 ? '' : 's'}`;
 
             if (products.length === 0) {
-                gridEl.innerHTML = `<p class="col-span-full text-center text-gray-500 py-8">No se encontraron artículos que coincidan con tu búsqueda.</p>`;
+                gridEl.innerHTML = `<p class="col-span-full text-center text-gray-500 py-8">No se encontraron artículos en esta categoría.</p>`;
                 return;
             }
 
@@ -191,6 +316,8 @@
                 // Formatear Nro a 6 dígitos con ceros a la izquierda (ej: 72 -> "000072")
                 const nroFormateado = String(nro).trim().padStart(6, '0');
                 const rutaImagen = `img/${nroFormateado}.png`;
+                const mensajeWa = encodeURIComponent(`Buenos dias, me interesa el lote Nro ${nro}`);
+                const linkWa = `https://wa.me/5493513998168?text=${mensajeWa}`;
 
                 const card = document.createElement('div');
                 card.className = 'product-card bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md';
@@ -218,9 +345,19 @@
                             <p class="text-gray-800 text-sm font-medium leading-relaxed">${descripcion}</p>
                         </div>
                     </div>
-                    <div class="px-4 pb-4 pt-3 border-t border-gray-100 flex items-center justify-between bg-gray-50/50">
-                        <span class="text-xs text-gray-500 font-medium">Precio Publicado</span>
-                        <span class="text-lg font-bold text-blue-600">${precio}</span>
+                    <div class="px-4 pb-4 pt-3 border-t border-gray-100 flex items-center justify-between gap-2 bg-gray-50/50">
+                        <div>
+                            <span class="block text-[11px] text-gray-500 font-medium">Precio Publicado</span>
+                            <span class="text-lg font-bold text-blue-600">${precio}</span>
+                        </div>
+                        <a 
+                            href="${linkWa}" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white text-xs font-medium px-3 py-2 rounded-lg shadow-sm transition-colors"
+                        >
+                            <span>Consultar</span>
+                        </a>
                     </div>
                 `;
 
@@ -234,6 +371,10 @@
             document.getElementById('modalNro').textContent = `Artículo #${nro}`;
             document.getElementById('modalDesc').textContent = desc;
             document.getElementById('modalPrice').textContent = price;
+
+            const mensajeWa = encodeURIComponent(`Buenos dias, me interesa el lote Nro ${nro}`);
+            document.getElementById('modalWhatsappBtn').href = `https://wa.me/5493513998168?text=${mensajeWa}`;
+
             const modal = document.getElementById('imageModal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
@@ -250,16 +391,8 @@
             if (e.key === 'Escape') closeModal();
         });
 
-        // Filtro de búsqueda en tiempo real (busca por Nro o Descripción)
-        document.getElementById('searchInput').addEventListener('input', (e) => {
-            const term = e.target.value.toLowerCase().trim();
-            const filtered = availableProducts.filter(item => {
-                const nroStr = String(item["Nro"] ?? '').toLowerCase();
-                const descStr = String(getDescripcion(item)).toLowerCase();
-                return nroStr.includes(term) || descStr.includes(term);
-            });
-            renderProducts(filtered);
-        });
+        // Filtro de búsqueda en tiempo real (busca por Nro o Descripción dentro de la solapa activa)
+        document.getElementById('searchInput').addEventListener('input', applyFilters);
 
         // Iniciar al cargar la página
         loadStock();
