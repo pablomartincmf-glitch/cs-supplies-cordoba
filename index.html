@@ -163,7 +163,7 @@
 
     <script>
         let availableProducts = [];
-        let activeTab = 'M'; // Solapa activa por defecto: Monedas ('M')
+        let activeTab = 'M';
 
         // Función auxiliar para obtener la descripción sin importar problemas de codificación de la tilde
         function getDescripcion(item) {
@@ -173,13 +173,13 @@
             return descKey ? item[descKey] : 'Sin descripción';
         }
 
-        // Obtiene el tipo de registro ('M', 'B', 'C') desde FIELD3 o columna equivalente
+        // Obtiene el tipo de registro ('M', 'B', 'T') desde el campo "Tipo"
         function getItemType(item) {
-            const rawType = item["FIELD3"] ?? item["Tipo"] ?? item["Categoria"] ?? item["Categoría"] ?? "";
+            const rawType = item["Tipo"] ?? item["tipo"] ?? '';
             return String(rawType).trim().toUpperCase();
         }
 
-        // Filtra la lista según la pestaña seleccionada ('M', 'B' o 'C')
+        // Filtra la lista según la pestaña seleccionada ('M', 'B' o 'T')
         function filterByTab(products, tab) {
             return products.filter(item => getItemType(item) === tab);
         }
@@ -188,98 +188,19 @@
         function updateTabCounts() {
             document.getElementById('count-M').textContent = filterByTab(availableProducts, 'M').length;
             document.getElementById('count-B').textContent = filterByTab(availableProducts, 'B').length;
-            document.getElementById('count-C').textContent = filterByTab(availableProducts, 'C').length;
+            document.getElementById('count-T').textContent = filterByTab(availableProducts, 'T').length;
         }
 
         // Cambia la solapa activa y vuelve a aplicar el filtro
         function selectTab(tab) {
-            activeTab = tab;
-
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                const isSelected = btn.getAttribute('data-tab') === tab;
-                const badge = btn.querySelector('span:last-child');
-
-                if (isSelected) {
-                    btn.classList.remove('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
-                    btn.classList.add('border-blue-600', 'text-blue-600', 'font-semibold');
-                    badge.classList.remove('bg-gray-200', 'text-gray-700');
-                    badge.classList.add('bg-blue-100', 'text-blue-700');
-                } else {
-                    btn.classList.remove('border-blue-600', 'text-blue-600', 'font-semibold');
-                    btn.classList.add('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
-                    badge.classList.remove('bg-blue-100', 'text-blue-700');
-                    badge.classList.add('bg-gray-200', 'text-gray-700');
-                }
-            });
-
-            applyFilters();
-        }
-
-        // Aplica tanto el filtro de solapa como el de texto de búsqueda
-        function applyFilters() {
-            const term = document.getElementById('searchInput').value.toLowerCase().trim();
-            const byTab = filterByTab(availableProducts, activeTab);
-
-            const filtered = byTab.filter(item => {
-                if (!term) return true;
-                const nroStr = String(item["Nro"] ?? '').toLowerCase();
-                const descStr = String(getDescripcion(item)).toLowerCase();
-                return nroStr.includes(term) || descStr.includes(term);
-            });
-
-            renderProducts(filtered);
-        }
-
-        // Función para cargar el archivo stock.json
-        async function loadStock() {
-            const statusEl = document.getElementById('statusMessage');
-            const gridEl = document.getElementById('productGrid');
-
-            try {
-                // Agregamos un timestamp (?v=...) para evitar caché vieja del navegador
-                const response = await fetch(`stock.json?v=${new Date().getTime()}`);
-                
-                if (!response.ok) {
-                    throw new Error(`No se pudo cargar stock.json (Error ${response.status})`);
-                }
-
-                // Leemos como ArrayBuffer para manejar tanto UTF-8 como Windows-1252 (acentos de Excel/CSV)
-                const buffer = await response.arrayBuffer();
-                let text = new TextDecoder('utf-8').decode(buffer);
-                if (text.includes('\ufffd')) {
-                    text = new TextDecoder('windows-1252').decode(buffer);
-                }
-
-                const data = JSON.parse(text);
-                const rawList = Array.isArray(data) ? data : (data.productos || data.items || data.stock || Object.values(data)[0]);
-
-                if (!Array.isArray(rawList)) {
-                    throw new Error("El formato de stock.json no es una lista válida.");
-                }
-
-                // FILTRO PRINCIPAL: Solo mostrar cuando "Fecha Venta" esté vacío
-                availableProducts = rawList.filter(item => {
-                    const fechaVenta = item["Fecha Venta"];
-                    return fechaVenta === undefined || fechaVenta === null || String(fechaVenta).trim() === "";
-                });
-
-                updateTabCounts();
-
-                if (availableProducts.length === 0) {
-                    statusEl.textContent = "No hay artículos disponibles en este momento.";
-                    return;
-                }
-
-                statusEl.classList.add('hidden');
-                gridEl.classList.remove('hidden');
-
+// ... existing code ... -->
                 // Si Monedas ('M') no tiene artículos disponibles, abrir automáticamente la primera solapa con stock
                 if (filterByTab(availableProducts, 'M').length === 0) {
                     if (filterByTab(availableProducts, 'B').length > 0) {
                         selectTab('B');
                         return;
-                    } else if (filterByTab(availableProducts, 'C').length > 0) {
-                        selectTab('C');
+                    } else if (filterByTab(availableProducts, 'T').length > 0) {
+                        selectTab('T');
                         return;
                     }
                 }
@@ -301,7 +222,7 @@
             const counterEl = document.getElementById('counterText');
             
             gridEl.innerHTML = '';
-            const tabLabels = { M: 'Monedas', B: 'Billetes', C: 'Chapas' };
+            const tabLabels = { M: 'Monedas', B: 'Billetes', T: 'Chapas' };
             counterEl.textContent = `${tabLabels[activeTab]}: ${products.length} artículo${products.length === 1 ? '' : 's'} disponible${products.length === 1 ? '' : 's'}`;
 
             if (products.length === 0) {
