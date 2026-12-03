@@ -191,6 +191,7 @@
         // Cambia el valor de ADMIN_PASS por la contraseña que prefieras usar
         // =========================================================================
         const ADMIN_PASS = "Talleres1422";
+        const GOOGLE_SHEET_API_URL = "https://script.google.com/macros/s/AKfycbw2LwgWbWhWA9aCZwBzVfHWm1reRNIOQVpX19R_t5HJroEp3cUrvcuFspLJh5ao3BI/exec";
 
         let soldProducts = [];
         let allColumns = [];
@@ -262,7 +263,11 @@
             const tableWrapper = document.getElementById('tableWrapper');
 
             try {
-                const response = await fetch(`stock.json?v=${new Date().getTime()}`);
+                const sourceUrl = GOOGLE_SHEET_API_URL 
+                    ? GOOGLE_SHEET_API_URL 
+                    : `stock.json?v=${new Date().getTime()}`;
+
+                const response = await fetch(sourceUrl);
                 if (!response.ok) throw new Error(`Error ${response.status}`);
 
                 const buffer = await response.arrayBuffer();
