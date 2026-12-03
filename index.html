@@ -335,7 +335,8 @@
                 
                 // Formatear Nro a 6 dígitos con ceros a la izquierda (ej: 72 -> "000072")
                 const nroFormateado = String(nro).trim().padStart(6, '0');
-                const rutaImagen = `img/${nroFormateado}.png`;
+                const cacheBuster = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+                const rutaImagen = `img/${nroFormateado}.png?v=${cacheBuster}`;
                 const mensajeWa = encodeURIComponent(`Buenos dias, me interesa el lote Nro ${nro}`);
                 const linkWa = `https://wa.me/5493513998168?text=${mensajeWa}`;
 
