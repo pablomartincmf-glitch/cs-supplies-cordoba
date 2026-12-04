@@ -146,8 +146,20 @@
             </div>
         </div>
     </header>
-            </div>
+
+    <!-- Contenedor Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow w-full">
+        <!-- Mensaje de carga o error -->
+        <div id="statusMessage" class="text-center py-12 text-gray-500">
+            Cargando catálogo...
         </div>
+
+        <!-- Grilla de Productos -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 hidden">
+            <!-- Las tarjetas se generarán aquí con JavaScript -->
+        </div>
+    </main>
+
     <!-- Modal para ver imagen en grande -->
     <div id="imageModal" class="fixed inset-0 bg-black/80 z-50 hidden items-center justify-center p-4" onclick="closeModal()">
         <div class="relative max-w-4xl w-full bg-white rounded-xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
@@ -213,20 +225,21 @@
         }
 
         // Cambia la solapa activa y vuelve a aplicar el filtro
-        function selectTab(tab) {
-            activeTab = tab;
+        // Función para cargar el inventario desde Google Sheets
+        async function loadStock() {
+            const statusEl = document.getElementById('statusMessage');
+            const gridEl = document.getElementById('productGrid');
 
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                const isSelected = btn.getAttribute('data-tab') === tab;
-                const badge = btn.querySelector('span:last-child');
+            try {
+                const sourceUrl = GOOGLE_SHEET_API_URL 
+                    ? GOOGLE_SHEET_API_URL 
+                    : `stock.json?v=${new Date().getTime()}`;
 
-                if (isSelected) {
-                    btn.classList.remove('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
-                    btn.classList.add('border-blue-600', 'text-blue-600', 'font-semibold');
-                    if (badge) {
-                        badge.classList.remove('bg-gray-200', 'text-gray-700');
-                        badge.classList.add('bg-blue-100', 'text-blue-700');
-                    }
+                const response = await fetch(sourceUrl);
+                
+                if (!response.ok) {
+                    throw new Error(`No se pudo cargar el inventario (Error ${response.status})`);
+                }
                 } else {
                     btn.classList.remove('border-blue-600', 'text-blue-600', 'font-semibold');
                     btn.classList.add('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300', 'font-medium');
