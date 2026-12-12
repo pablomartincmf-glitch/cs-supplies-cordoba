@@ -282,6 +282,7 @@
         let activeTab = 'M';
         let selectedContinent = null;
         let selectedCountry = null;
+        let expandedContinents = new Set(['América']);
         let currentPage = 1;
         let itemsPerPage = 24;
 
@@ -399,29 +400,6 @@
             if (item["Descripci\ufffdn"] !== undefined && item["Descripci\ufffdn"] !== null) return String(item["Descripci\ufffdn"]);
             const descKey = Object.keys(item).find(k => k.toLowerCase().startsWith('descripci'));
             return descKey && item[descKey] !== null ? String(item[descKey]) : 'Sin descripción';
-        }
-
-            const desc = getDescripcion(item);
-            const matched = matchCountryInText(desc);
-            if (matched) {
-                return {
-                    continent: explicitContinent || matched.continent,
-                    country: matched.canonical
-                };
-            }
-
-            return {
-                continent: explicitContinent || 'Otros / Sin especificar',
-                country: 'Sin especificar'
-            };
-        }
-
-        // Función auxiliar para obtener la descripción sin importar problemas de codificación de la tilde
-        function getDescripcion(item) {
-            if (item["Descripción"] !== undefined) return item["Descripción"];
-            if (item["Descripci\ufffdn"] !== undefined) return item["Descripci\ufffdn"];
-            const descKey = Object.keys(item).find(k => k.toLowerCase().startsWith('descripci'));
-            return descKey ? item[descKey] : 'Sin descripción';
         }
 
         // Obtiene el tipo de registro ('M', 'B', 'T') desde el campo "Tipo"
