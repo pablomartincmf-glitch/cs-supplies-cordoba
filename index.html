@@ -315,9 +315,10 @@
                 const dynamicMap = {};
 
                 rows.forEach(row => {
-                    const paisRaw = (row["País"] || row["Pais"] || row["pais"] || "").trim();
-                    const continenteRaw = (row["Continente"] || row["continente"] || "").trim();
-                    const aliasRaw = (row["Alias"] || row["alias"] || "").trim();
+                    if (!row || typeof row !== 'object') return;
+                    const paisRaw = String(row["País"] ?? row["Pais"] ?? row["pais"] ?? "").trim();
+                    const continenteRaw = String(row["Continente"] ?? row["continente"] ?? "").trim();
+                    const aliasRaw = String(row["Alias"] ?? row["alias"] ?? "").trim();
 
                     if (!paisRaw || !continenteRaw) return;
 
@@ -365,8 +366,8 @@
 
         // Obtiene Continente y País de cada lote (lee columnas si existen o busca en el diccionario cargado del Sheet)
         function getGeoInfo(item) {
-            const explicitContinent = (item["Continente"] || item["continente"] || "").trim();
-            const explicitCountry = (item["País"] || item["Pais"] || item["pais"] || "").trim();
+            const explicitContinent = String(item["Continente"] ?? item["continente"] ?? "").trim();
+            const explicitCountry = String(item["País"] ?? item["Pais"] ?? item["pais"] ?? "").trim();
 
             if (explicitCountry) {
                 const found = countryLookupMap[explicitCountry.toLowerCase()];
@@ -375,6 +376,30 @@
                     country: found ? found.canonical : explicitCountry
                 };
             }
+
+            const desc = String(getDescripcion(item));
+            const matched = matchCountryInText(desc);
+            if (matched) {
+                return {
+                    continent: explicitContinent || matched.continent,
+                    country: matched.canonical
+                };
+            }
+
+            return {
+                continent: explicitContinent || 'Otros / Sin especificar',
+                country: 'Sin especificar'
+            };
+        }
+
+        // Función auxiliar para obtener la descripción sin importar problemas de codificación de la tilde
+        function getDescripcion(item) {
+            if (!item || typeof item !== 'object') return 'Sin descripción';
+            if (item["Descripción"] !== undefined && item["Descripción"] !== null) return String(item["Descripción"]);
+            if (item["Descripci\ufffdn"] !== undefined && item["Descripci\ufffdn"] !== null) return String(item["Descripci\ufffdn"]);
+            const descKey = Object.keys(item).find(k => k.toLowerCase().startsWith('descripci'));
+            return descKey && item[descKey] !== null ? String(item[descKey]) : 'Sin descripción';
+        }
 
             const desc = getDescripcion(item);
             const matched = matchCountryInText(desc);
@@ -743,6 +768,7 @@
 
                 // FILTRO PRINCIPAL: Solo mostrar cuando "Fecha Venta" esté vacío
                 availableProducts = rawList.filter(item => {
+                    if (!item || typeof item !== 'object') return false;
                     const fechaVenta = item["Fecha Venta"];
                     return fechaVenta === undefined || fechaVenta === null || String(fechaVenta).trim() === "";
                 });
@@ -758,6 +784,7 @@
                 layoutEl.classList.remove('hidden');
                 layoutEl.classList.add('flex');
 
+                // Si la pestaña 'M' está vacía pero hay artículos en 'B' o 'T', cambiar automáticamente a esa pestaña
                 if (filterByTab(availableProducts, 'M').length === 0) {
                     if (filterByTab(availableProducts, 'B').length > 0) {
                         selectTab('B');
@@ -768,13 +795,13 @@
                     }
                 }
 
-                applyFilters();
+                applyFilters(true);
 
             } catch (error) {
                 console.error("Error cargando el stock:", error);
                 statusEl.innerHTML = `
                     <p class="text-red-500 font-semibold">Error al cargar el inventario.</p>
-                    <p class="text-xs mt-1">Verifica la conexión con Google Sheets e intenta recargar la página.</p>
+                    <p class="text-xs mt-1">${error.message || 'Verifica la conexión con Google Sheets e intenta recargar la página.'}</p>
                 `;
             }
         }
