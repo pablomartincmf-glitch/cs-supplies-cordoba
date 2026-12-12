@@ -1,4 +1,151 @@
-<!-- ... existing code ... -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Disponible - CS_Supplies Córdoba</title>
+    <!-- Tailwind CSS para diseño limpio y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilo sutil para suavizar la carga de imágenes */
+        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        /* Ocultar barra de scroll horizontal en pestañas móviles manteniendo desplazamiento */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Encabezado y Buscador -->
+    <header class="bg-white shadow-sm sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3.5">
+            <div class="flex items-center gap-3 text-center md:text-left">
+                <a href="index.html" class="shrink-0">
+                    <img 
+                        src="logo/CS_Supplies.png" 
+                        alt="Logo CS_Supplies" 
+                        class="h-12 w-auto object-contain rounded-lg"
+                        onerror="this.style.display='none'"
+                    >
+                </a>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-bold text-gray-900">CS_Supplies - Córdoba</h1>
+                    <p class="text-xs sm:text-sm text-gray-500" id="counterText">Cargando inventario...</p>
+                </div>
+            </div>
+            
+            <!-- Navegación, Íconos de Contacto/Admin y Buscador -->
+            <div class="flex flex-wrap sm:flex-nowrap items-center justify-center md:justify-end gap-2.5 w-full md:w-auto">
+                <a 
+                    href="acerca.html" 
+                    class="text-center text-xs sm:text-sm font-medium text-blue-600 bg-blue-50 hover:bg-blue-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap"
+                >
+                    Acerca de mí
+                </a>
+
+                <!-- Grupo de 4 íconos: WhatsApp, Email, Instagram y Libro Contable (Admin) -->
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <!-- 1. WhatsApp -->
+                    <a 
+                        href="https://wa.me/5493513998168?text=Buenos%20dias%2C%20me%20interesa%20hacer%20una%20consulta" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        title="Contactar por WhatsApp"
+                        aria-label="WhatsApp"
+                        class="p-2 rounded-lg bg-green-50 text-green-600 hover:bg-green-600 hover:text-white transition-colors"
+                    >
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                        </svg>
+                    </a>
+
+                    <!-- 2. Email -->
+                    <a 
+                        href="mailto:cssuppliescba@gmail.com" 
+                        title="Enviar Email (cssuppliescba@gmail.com)"
+                        aria-label="Email"
+                        class="p-2 rounded-lg bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </a>
+
+                    <!-- 3. Instagram -->
+                    <a 
+                        href="https://www.instagram.com/cssuppliescba/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        title="Seguir en Instagram (@cssuppliescba)"
+                        aria-label="Instagram"
+                        class="p-2 rounded-lg bg-pink-50 text-pink-600 hover:bg-pink-600 hover:text-white transition-colors"
+                    >
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+
+                    <!-- 4. Libro Contable (Acceso Administración / Vendidos) -->
+                    <a 
+                        href="vendidos.html" 
+                        title="Acceso Administración - Libro de Ventas"
+                        aria-label="Acceso Administración"
+                        class="p-2 rounded-lg bg-amber-50 text-amber-700 hover:bg-amber-600 hover:text-white transition-colors"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Buscador -->
+                <div class="w-full sm:w-56 md:w-64">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Buscar Nro o descripción..." 
+                        class="w-full px-3.5 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    >
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de Solapas por Tipo (Monedas, Billetes, Chapas) -->
+        <div class="border-t border-gray-100 bg-gray-50/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <nav class="flex space-x-2 sm:space-x-6 overflow-x-auto no-scrollbar" aria-label="Categorías">
+                    <button 
+                        type="button" 
+                        data-tab="M" 
+                        onclick="selectTab('M')" 
+                        class="tab-btn whitespace-nowrap py-3 px-3 border-b-2 border-blue-600 text-blue-600 font-semibold text-sm flex items-center gap-2 transition-colors cursor-pointer"
+                    >
+                        <span>Monedas</span>
+                        <span id="count-M" class="bg-blue-100 text-blue-700 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                    <button 
+                        type="button" 
+                        data-tab="B" 
+                        onclick="selectTab('B')" 
+                        class="tab-btn whitespace-nowrap py-3 px-3 border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 font-medium text-sm flex items-center gap-2 transition-colors cursor-pointer"
+                    >
+                        <span>Billetes</span>
+                        <span id="count-B" class="bg-gray-200 text-gray-700 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                    <button 
+                        type="button" 
+                        data-tab="T" 
+                        onclick="selectTab('T')" 
+                        class="tab-btn whitespace-nowrap py-3 px-3 border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 font-medium text-sm flex items-center gap-2 transition-colors cursor-pointer"
+                    >
+                        <span>Chapas</span>
+                        <span id="count-T" class="bg-gray-200 text-gray-700 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
     <!-- Contenedor Principal -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-grow w-full">
         <!-- Mensaje de carga o error -->
@@ -106,7 +253,26 @@
             </div>
         </div>
     </main>
-<!-- ... existing code ... -->
+
+    <!-- Modal para ampliar foto al hacer clic -->
+    <div id="imageModal" class="fixed inset-0 bg-black/80 z-50 hidden items-center justify-center p-4" onclick="closeModal()">
+        <div class="relative max-w-3xl w-full bg-white rounded-xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button 
+                onclick="closeModal()" 
+                aria-label="Cerrar imagen"
+                class="absolute top-3 right-3 bg-gray-900/75 hover:bg-gray-900 text-white rounded-full p-2 transition-colors z-10 cursor-pointer"
+            >
+                <svg class="w-5 h-5" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <div class="bg-gray-100 flex items-center justify-center p-4 max-h-[80vh]">
+                <img id="modalImg" src="" alt="Vista ampliada" class="max-h-[75vh] w-auto object-contain rounded">
+            </div>
+            <div id="modalCaption" class="p-4 bg-white text-center font-medium text-gray-800 border-t"></div>
+        </div>
+    </div>
+
     <script>
         const GOOGLE_SHEET_API_URL = "https://script.google.com/macros/s/AKfycbw2LwgWbWhWA9aCZwBzVfHWm1reRNIOQVpX19R_t5HJroEp3cUrvcuFspLJh5ao3BI/exec";
         
@@ -170,7 +336,6 @@
             }
 
             const desc = getDescripcion(item);
-            // Buscar coincidencia de palabra completa en la descripción (ordenando de más largo a más corto para evitar falsos positivos)
             const sortedKeys = Object.keys(COUNTRY_TO_CONTINENT).sort((a, b) => b.length - a.length);
             for (const key of sortedKeys) {
                 const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -262,7 +427,6 @@
             container.innerHTML = '';
             document.getElementById('geoAllCount').textContent = tabProducts.length;
 
-            // Actualizar estado visual del botón "Todos los países"
             const allBtn = document.getElementById('geoAllBtn');
             const isAllActive = !selectedContinent && !selectedCountry;
             allBtn.className = isAllActive
@@ -283,7 +447,6 @@
                 const wrapper = document.createElement('div');
                 wrapper.className = 'border-b border-gray-100 last:border-b-0 pb-1';
 
-                // Fila del Continente
                 const contRow = document.createElement('div');
                 contRow.className = `flex items-center justify-between rounded-lg px-2 py-1.5 text-sm transition-colors ${
                     isContinentSelected ? 'bg-blue-50 text-blue-700 font-bold' : 'text-gray-800 hover:bg-gray-50 font-semibold'
@@ -320,7 +483,6 @@
 
                 wrapper.appendChild(contRow);
 
-                // Lista de Países dentro del Continente
                 if (isExpanded) {
                     const countryList = document.createElement('div');
                     countryList.className = 'pl-6 pr-1 py-1 space-y-0.5';
@@ -348,7 +510,6 @@
                         `;
                         countryBtn.addEventListener('click', () => {
                             selectGeoFilter(continent, country);
-                            // Cerrar el menú móvil tras elegir un país
                             if (window.innerWidth < 1024) {
                                 document.getElementById('geoTreeSidebar').classList.add('hidden');
                             }
@@ -430,21 +591,18 @@
             }
 
             const filtered = tabProducts.filter(item => {
-                // Filtro de Continente / País
                 if (selectedContinent) {
                     const geo = getGeoInfo(item);
                     if (geo.continent !== selectedContinent) return false;
                     if (selectedCountry && geo.country !== selectedCountry) return false;
                 }
 
-                // Filtro de búsqueda por texto
                 if (!term) return true;
                 const nroStr = String(item["Nro"] ?? '').toLowerCase();
                 const descStr = String(getDescripcion(item)).toLowerCase();
                 return nroStr.includes(term) || descStr.includes(term);
             });
 
-            // Cálculo de paginado
             const totalItems = filtered.length;
             const totalPages = Math.max(1, Math.ceil(totalItems / itemsPerPage));
             if (currentPage > totalPages) currentPage = totalPages;
@@ -454,7 +612,6 @@
             const endIndex = Math.min(startIndex + itemsPerPage, totalItems);
             const pageItems = filtered.slice(startIndex, endIndex);
 
-            // Actualizar contador superior e indicador de rango
             const tabLabels = { M: 'Monedas', B: 'Billetes', T: 'Chapas' };
             document.getElementById('counterText').textContent = `${tabLabels[activeTab]}: ${totalItems} artículo${totalItems === 1 ? '' : 's'} disponible${totalItems === 1 ? '' : 's'}`;
             document.getElementById('pageRangeText').textContent = totalItems === 0
@@ -488,10 +645,8 @@
                 return btn;
             };
 
-            // Botón Anterior
             nav.appendChild(createBtn('← Anterior', currentPage - 1, currentPage === 1));
 
-            // Números de página con elipsis si hay muchas páginas
             const pages = [];
             for (let i = 1; i <= totalPages; i++) {
                 if (i === 1 || i === totalPages || (i >= currentPage - 1 && i <= currentPage + 1)) {
@@ -512,7 +667,6 @@
                 }
             });
 
-            // Botón Siguiente
             nav.appendChild(createBtn('Siguiente →', currentPage + 1, currentPage === totalPages));
         }
 
@@ -532,7 +686,6 @@
                     throw new Error(`No se pudo cargar el inventario (Error ${response.status})`);
                 }
 
-                // Leemos como ArrayBuffer para manejar tanto UTF-8 como Windows-1252 (acentos de Excel/CSV)
                 const buffer = await response.arrayBuffer();
                 let text = new TextDecoder('utf-8').decode(buffer);
                 if (text.includes('\ufffd')) {
@@ -563,7 +716,6 @@
                 layoutEl.classList.remove('hidden');
                 layoutEl.classList.add('flex');
 
-                // Si Monedas ('M') no tiene artículos disponibles, abrir automáticamente la primera solapa con stock
                 if (filterByTab(availableProducts, 'M').length === 0) {
                     if (filterByTab(availableProducts, 'B').length > 0) {
                         selectTab('B');
@@ -594,7 +746,94 @@
                 gridEl.innerHTML = `<p class="col-span-full text-center text-gray-500 py-10 bg-white rounded-xl border border-gray-200">No se encontraron artículos con los filtros seleccionados.</p>`;
                 return;
             }
-// ... existing code ...
+
+            products.forEach(item => {
+                const nro = item["Nro"] ?? 'S/N';
+                const descripcion = getDescripcion(item);
+                const precioVenta = (item["Precio Venta"] || '').trim();
+                const precioLista = (item["Precio"] || '').trim();
+                const precioMostrar = precioVenta || precioLista || 'Consultar';
+                const geo = getGeoInfo(item);
+
+                // Construir ruta de imagen: img/000001.png (6 dígitos rellenos con ceros a la izquierda)
+                const nroFormateado = String(nro).trim().padStart(6, '0');
+                const rutaImagen = `img/${nroFormateado}.png`;
+
+                // Mensaje prearmado para consultar por WhatsApp
+                const whatsappMsg = encodeURIComponent(`Hola! Me interesa el lote #${nro} (${descripcion}) que vi en el catálogo.`);
+                const whatsappUrl = `https://wa.me/5493513998168?text=${whatsappMsg}`;
+
+                const card = document.createElement('article');
+                card.className = 'bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-200';
+
+                card.innerHTML = `
+                    <div class="relative aspect-[4/3] bg-gray-100 overflow-hidden group cursor-pointer" onclick="openModal('${rutaImagen}', 'Lote #${nro} - ${descripcion.replace(/'/g, "\\'")}')">
+                        <img 
+                            src="${rutaImagen}" 
+                            alt="Lote #${nro} - ${descripcion}" 
+                            loading="lazy"
+                            class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+                            onerror="this.onerror=null; this.src='https://placehold.co/400x300/f3f4f6/9ca3af?text=Lote+%23${nroFormateado}';"
+                        >
+                        <span class="absolute top-2.5 left-2.5 bg-gray-900/80 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow-xs">
+                            #${nro}
+                        </span>
+                        ${geo.country !== 'Sin especificar' ? `
+                        <span class="absolute bottom-2.5 left-2.5 bg-white/90 text-gray-700 text-[11px] font-semibold px-2 py-0.5 rounded border border-gray-200 shadow-xs">
+                            ${geo.country}
+                        </span>` : ''}
+                    </div>
+                    
+                    <div class="p-4 flex flex-col flex-grow justify-between">
+                        <h2 class="text-sm font-medium text-gray-800 line-clamp-2 mb-3" title="${descripcion}">
+                            ${descripcion}
+                        </h2>
+                        
+                        <div class="pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
+                            <div>
+                                <span class="text-xs text-gray-400 block">Precio</span>
+                                <span class="text-lg font-bold text-gray-900">${precioMostrar}</span>
+                            </div>
+                            
+                            <a 
+                                href="${whatsappUrl}" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white text-xs font-semibold px-3 py-2 rounded-lg shadow-xs transition-colors shrink-0"
+                            >
+                                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                                </svg>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                `;
+
+                gridEl.appendChild(card);
+            });
+        }
+
+        // Funciones del Modal para ver imagen en grande
+        function openModal(imgSrc, caption) {
+            const modal = document.getElementById('imageModal');
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('modalCaption').textContent = caption;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Cerrar modal con tecla Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+
         // Filtro de búsqueda en tiempo real (reinicia a página 1 al escribir)
         document.getElementById('searchInput').addEventListener('input', () => {
             currentPage = 1;
