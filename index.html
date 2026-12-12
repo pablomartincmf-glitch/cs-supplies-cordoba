@@ -274,82 +274,115 @@
     </div>
 
     <script>
-        const GOOGLE_SHEET_API_URL = "https://script.google.com/macros/s/AKfycbw2LwgWbWhWA9aCZwBzVfHWm1reRNIOQVpX19R_t5HJroEp3cUrvcuFspLJh5ao3BI/exec";
+        const GOOGLE_SHEET_API_URL = "https://script.google.com/macros/s/AKfycbyZTAofp_RsJO1iSDanhdrvu_pFu4OpjMp9SCzsr5XEo9ubc_Pu1pznXTiTIyn1NF6R/exec";
+        // URL de la nueva pestaña "Paises" en tu Google Sheet (ej: ?sheet=Paises)
+        const GOOGLE_SHEET_COUNTRIES_URL = `${GOOGLE_SHEET_API_URL}?sheet=Paises`;
         
         let availableProducts = [];
         let activeTab = 'M';
         let selectedContinent = null;
         let selectedCountry = null;
-        let expandedContinents = new Set(['América', 'Europa']);
         let currentPage = 1;
         let itemsPerPage = 24;
 
-        // Diccionario de detección automática País -> Continente (si no existen columnas explícitas en el Sheet)
-        const COUNTRY_TO_CONTINENT = {
-            'Argentina': 'América', 'Brasil': 'América', 'Brazil': 'América', 'Chile': 'América',
-            'Uruguay': 'América', 'Paraguay': 'América', 'Bolivia': 'América', 'Perú': 'América',
-            'Peru': 'América', 'Colombia': 'América', 'Venezuela': 'América', 'Ecuador': 'América',
-            'México': 'América', 'Mexico': 'América', 'Estados Unidos': 'América', 'EEUU': 'América',
-            'EE.UU.': 'América', 'USA': 'América', 'Canadá': 'América', 'Canada': 'América',
-            'Cuba': 'América', 'Costa Rica': 'América', 'Panamá': 'América', 'Guatemala': 'América',
-            'Honduras': 'América', 'El Salvador': 'América', 'Nicaragua': 'América', 'República Dominicana': 'América',
-            'España': 'Europa', 'Francia': 'Europa', 'Italia': 'Europa', 'Alemania': 'Europa',
-            'Reino Unido': 'Europa', 'Inglaterra': 'Europa', 'Gran Bretaña': 'Europa', 'Portugal': 'Europa',
-            'Rusia': 'Europa', 'URSS': 'Europa', 'Unión Soviética': 'Europa', 'Polonia': 'Europa',
-            'Países Bajos': 'Europa', 'Holanda': 'Europa', 'Bélgica': 'Europa', 'Suiza': 'Europa',
-            'Austria': 'Europa', 'Suecia': 'Europa', 'Noruega': 'Europa', 'Dinamarca': 'Europa',
-            'Finlandia': 'Europa', 'Grecia': 'Europa', 'Irlanda': 'Europa', 'Hungría': 'Europa',
-            'República Checa': 'Europa', 'Checoslovaquia': 'Europa', 'Yugoslavia': 'Europa',
-            'Rumania': 'Europa', 'Bulgaria': 'Europa', 'Ucrania': 'Europa', 'Croacia': 'Europa',
-            'Japón': 'Asia', 'Japon': 'Asia', 'China': 'Asia', 'India': 'Asia', 'Corea': 'Asia',
-            'Corea del Sur': 'Asia', 'Tailandia': 'Asia', 'Vietnam': 'Asia', 'Indonesia': 'Asia',
-            'Filipinas': 'Asia', 'Malasia': 'Asia', 'Singapur': 'Asia', 'Taiwán': 'Asia',
-            'Turquía': 'Asia', 'Israel': 'Asia', 'Líbano': 'Asia', 'Irán': 'Asia', 'Irak': 'Asia',
-            'Arabia Saudita': 'Asia', 'Emiratos Árabes': 'Asia', 'Siria': 'Asia', 'Jordania': 'Asia',
-            'Egipto': 'África', 'Sudáfrica': 'África', 'Marruecos': 'África', 'Argelia': 'África',
-            'Túnez': 'África', 'Nigeria': 'África', 'Kenia': 'África', 'Etiopía': 'África', 'Ghana': 'África',
-            'Australia': 'Oceanía', 'Nueva Zelanda': 'Oceanía', 'Cabo Verde': 'África','Imperio Ruso': 'Europa',
-            'Burundi': 'África', 'Sajonia': 'Europa', 'Creta': 'Europa', 'Baden': 'Europa', 'Baviera': 'Europa',
-            'Borneo Septentrional': 'Asia', 'Gabón': 'África', 'Fiji': 'Oceanía', 'Indias Orientales Neerlandesas': 'Asia',
-            'Bahamas': 'América', 'Sierra Leona': 'África', 'Afganistán': 'Medio Oriente', 'Lituania': 'Europa',
-            'Uzbekistán': 'Asia', 'Yemén': 'Medio Oriente', 'Bohemia y Moravia': 'Europa', 'Gibraltar': 'Europa',
-            'Isla de Man': 'Europa', 'Kuwait': 'Medio Oriente', 'Mauritania': 'África'
+        // Mapa dinámico País/Alias -> { continent, canonical } cargado desde Google Sheets
+        // Incluye un respaldo mínimo inicial por si aún no creaste la pestaña "Paises"
+        let countryLookupMap = {
+            'argentina': { continent: 'América', canonical: 'Argentina' },
+            'brasil': { continent: 'América', canonical: 'Brasil' },
+            'chile': { continent: 'América', canonical: 'Chile' },
+            'uruguay': { continent: 'América', canonical: 'Uruguay' },
+            'españa': { continent: 'Europa', canonical: 'España' },
+            'francia': { continent: 'Europa', canonical: 'Francia' },
+            'italia': { continent: 'Europa', canonical: 'Italia' },
+            'alemania': { continent: 'Europa', canonical: 'Alemania' }
         };
 
-        const CONTINENT_ORDER = ['América', 'Europa', 'Asia', 'África', 'Oceanía', 'Medio Oriente', 'Otros / Sin especificar'];
+        const CONTINENT_ORDER = ['América', 'Europa', 'Asia', 'África', 'Oceanía', 'Otros / Sin especificar'];
 
-        // Normaliza nombres equivalentes (ej: USA -> Estados Unidos)
-        function normalizeCountryName(raw) {
-            const map = {
-                'USA': 'Estados Unidos', 'EEUU': 'Estados Unidos', 'EE.UU.': 'Estados Unidos',
-                'Brazil': 'Brasil', 'Peru': 'Perú', 'Mexico': 'México', 'Canada': 'Canadá',
-                'Japon': 'Japón', 'Holanda': 'Países Bajos', 'Inglaterra': 'Reino Unido',
-                'Gran Bretaña': 'Reino Unido', 'URSS': 'Rusia / URSS', 'Unión Soviética': 'Rusia / URSS'
-            };
-            return map[raw] || raw;
+        // Carga el listado de Países y Continentes desde la nueva pestaña de Google Sheets
+        async function loadCountriesFromSheet() {
+            if (!GOOGLE_SHEET_COUNTRIES_URL) return;
+
+            try {
+                const response = await fetch(GOOGLE_SHEET_COUNTRIES_URL);
+                if (!response.ok) return;
+
+                const data = await response.json();
+                const rows = Array.isArray(data) ? data : (data.paises || data.items || Object.values(data)[0]);
+                if (!Array.isArray(rows) || rows.length === 0) return;
+
+                const dynamicMap = {};
+
+                rows.forEach(row => {
+                    const paisRaw = (row["País"] || row["Pais"] || row["pais"] || "").trim();
+                    const continenteRaw = (row["Continente"] || row["continente"] || "").trim();
+                    const aliasRaw = (row["Alias"] || row["alias"] || "").trim();
+
+                    if (!paisRaw || !continenteRaw) return;
+
+                    // Registrar nombre principal del país
+                    dynamicMap[paisRaw.toLowerCase()] = {
+                        continent: continenteRaw,
+                        canonical: paisRaw
+                    };
+
+                    // Registrar alias separados por coma (ej: "EEUU, USA, EE.UU.")
+                    if (aliasRaw) {
+                        aliasRaw.split(',').forEach(alias => {
+                            const cleanAlias = alias.trim();
+                            if (cleanAlias) {
+                                dynamicMap[cleanAlias.toLowerCase()] = {
+                                    continent: continenteRaw,
+                                    canonical: paisRaw
+                                };
+                            }
+                        });
+                    }
+                });
+
+                if (Object.keys(dynamicMap).length > 0) {
+                    countryLookupMap = dynamicMap;
+                }
+            } catch (err) {
+                console.warn("No se pudo cargar la pestaña Paises, usando respaldo local:", err);
+            }
         }
 
-        // Obtiene Continente y País de cada lote (lee columnas si existen o lo deduce de la descripción)
+        // Busca una coincidencia en countryLookupMap ordenando por longitud (para priorizar "Estados Unidos" sobre "Estados", etc.)
+        function matchCountryInText(text) {
+            if (!text) return null;
+            const keys = Object.keys(countryLookupMap).sort((a, b) => b.length - a.length);
+            for (const key of keys) {
+                const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                const regex = new RegExp(`(^|[^a-zA-ZáéíóúÁÉÍÓÚñÑ])${escaped}([^a-zA-ZáéíóúÁÉÍÓÚñÑ]|$)`, 'i');
+                if (regex.test(text)) {
+                    return countryLookupMap[key];
+                }
+            }
+            return null;
+        }
+
+        // Obtiene Continente y País de cada lote (lee columnas si existen o busca en el diccionario cargado del Sheet)
         function getGeoInfo(item) {
             const explicitContinent = (item["Continente"] || item["continente"] || "").trim();
             const explicitCountry = (item["País"] || item["Pais"] || item["pais"] || "").trim();
 
             if (explicitCountry) {
-                const normCountry = normalizeCountryName(explicitCountry);
-                const cont = explicitContinent || COUNTRY_TO_CONTINENT[explicitCountry] || COUNTRY_TO_CONTINENT[normCountry] || 'Otros / Sin especificar';
-                return { continent: cont, country: normCountry };
+                const found = countryLookupMap[explicitCountry.toLowerCase()];
+                return {
+                    continent: explicitContinent || (found ? found.continent : 'Otros / Sin especificar'),
+                    country: found ? found.canonical : explicitCountry
+                };
             }
 
             const desc = getDescripcion(item);
-            const sortedKeys = Object.keys(COUNTRY_TO_CONTINENT).sort((a, b) => b.length - a.length);
-            for (const key of sortedKeys) {
-                const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-                const regex = new RegExp(`(^|[^a-zA-ZáéíóúÁÉÍÓÚñÑ])${escaped}([^a-zA-ZáéíóúÁÉÍÓÚñÑ]|$)`, 'i');
-                if (regex.test(desc)) {
-                    const normCountry = normalizeCountryName(key);
-                    const cont = explicitContinent || COUNTRY_TO_CONTINENT[key];
-                    return { continent: cont, country: normCountry };
-                }
+            const matched = matchCountryInText(desc);
+            if (matched) {
+                return {
+                    continent: explicitContinent || matched.continent,
+                    country: matched.canonical
+                };
             }
 
             return {
@@ -681,11 +714,15 @@
             const layoutEl = document.getElementById('catalogLayout');
 
             try {
+                // Cargar primero (en paralelo) la pestaña "Paises" y el stock principal
                 const sourceUrl = GOOGLE_SHEET_API_URL 
                     ? GOOGLE_SHEET_API_URL 
                     : `stock.json?v=${new Date().getTime()}`;
 
-                const response = await fetch(sourceUrl);
+                const [, response] = await Promise.all([
+                    loadCountriesFromSheet(),
+                    fetch(sourceUrl)
+                ]);
                 
                 if (!response.ok) {
                     throw new Error(`No se pudo cargar el inventario (Error ${response.status})`);
