@@ -282,7 +282,7 @@
         let activeTab = 'M';
         let selectedContinent = null;
         let selectedCountry = null;
-        let expandedContinents = new Set(['América']);
+        let expandedContinents = new Set(['América', 'Europa']);
         let currentPage = 1;
         let itemsPerPage = 24;
 
@@ -761,27 +761,29 @@
                 statusEl.classList.add('hidden');
                 layoutEl.classList.remove('hidden');
                 layoutEl.classList.add('flex');
+        // Función auxiliar para obtener el precio buscando variantes en el nombre de la columna
+        function getPrecio(item) {
+            if (!item || typeof item !== 'object') return 'Consultar';
 
-                // Si la pestaña 'M' está vacía pero hay artículos en 'B' o 'T', cambiar automáticamente a esa pestaña
-                if (filterByTab(availableProducts, 'M').length === 0) {
-                    if (filterByTab(availableProducts, 'B').length > 0) {
-                        selectTab('B');
-                        return;
-                    } else if (filterByTab(availableProducts, 'T').length > 0) {
-                        selectTab('T');
-                        return;
-                    }
-                }
+            // 1. Buscar primero columnas que representen Precio de Venta (ej: "Precio Venta", "Precio Venta $", "Precio de venta")
+            const ventaKey = Object.keys(item).find(k => {
+                const clean = k.toLowerCase().trim();
+                return clean.includes('precio') && clean.includes('venta');
+            });
+        // Función auxiliar para obtener el precio desde la columna "Precio Publicado"
+        function getPrecio(item) {
+            if (!item || typeof item !== 'object') return 'Consultar';
 
-                applyFilters(true);
-
-            } catch (error) {
-                console.error("Error cargando el stock:", error);
-                statusEl.innerHTML = `
-                    <p class="text-red-500 font-semibold">Error al cargar el inventario.</p>
-                    <p class="text-xs mt-1">${error.message || 'Verifica la conexión con Google Sheets e intenta recargar la página.'}</p>
-                `;
+            // Buscar la columna "Precio Publicado" (sin importar mayúsculas o espacios)
+            const publicadoKey = Object.keys(item).find(k => {
+                const clean = k.toLowerCase().trim();
+                return clean.includes('precio') && clean.includes('publicado');
+            });
+            if (publicadoKey && item[publicadoKey] !== null && String(item[publicadoKey]).trim() !== '') {
+                return String(item[publicadoKey]).trim();
             }
+
+            return 'Consultar';
         }
 
         // Función para dibujar las tarjetas en pantalla
@@ -797,9 +799,7 @@
             products.forEach(item => {
                 const nro = item["Nro"] ?? 'S/N';
                 const descripcion = getDescripcion(item);
-                const precioVenta = (item["Precio Venta"] || '').trim();
-                const precioLista = (item["Precio"] || '').trim();
-                const precioMostrar = precioVenta || precioLista || 'Consultar';
+                const precioMostrar = getPrecio(item);
                 const geo = getGeoInfo(item);
 
                 // Construir ruta de imagen: img/000001.png (6 dígitos rellenos con ceros a la izquierda)
