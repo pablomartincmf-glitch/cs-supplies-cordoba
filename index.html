@@ -761,15 +761,31 @@
                 statusEl.classList.add('hidden');
                 layoutEl.classList.remove('hidden');
                 layoutEl.classList.add('flex');
-        // Función auxiliar para obtener el precio buscando variantes en el nombre de la columna
-        function getPrecio(item) {
-            if (!item || typeof item !== 'object') return 'Consultar';
 
-            // 1. Buscar primero columnas que representen Precio de Venta (ej: "Precio Venta", "Precio Venta $", "Precio de venta")
-            const ventaKey = Object.keys(item).find(k => {
-                const clean = k.toLowerCase().trim();
-                return clean.includes('precio') && clean.includes('venta');
-            });
+                // Seleccionar automáticamente una solapa con datos si 'M' estuviera vacía
+                if (filterByTab(availableProducts, 'M').length === 0) {
+                    if (filterByTab(availableProducts, 'B').length > 0) {
+                        selectTab('B');
+                        return;
+                    } else if (filterByTab(availableProducts, 'T').length > 0) {
+                        selectTab('T');
+                        return;
+                    }
+                }
+
+                applyFilters();
+
+            } catch (err) {
+                console.error(err);
+                statusEl.innerHTML = `
+                    <div class="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg max-w-lg mx-auto">
+                        <p class="font-semibold">No se pudo cargar el inventario</p>
+                        <p class="text-sm mt-1">Verifica la conexión con Google Sheets o el archivo de datos.</p>
+                    </div>
+                `;
+            }
+        }
+
         // Función auxiliar para obtener el precio desde la columna "Precio Publicado"
         function getPrecio(item) {
             if (!item || typeof item !== 'object') return 'Consultar';
