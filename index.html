@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo Disponible - CS_Supplies Córdoba</title>
+    <title>CSSupplies Córdoba</title>
+    <link rel="icon" href="logo/CS_Supplies.png" type="image/png">
     <!-- Tailwind CSS para diseño limpio y responsivo -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -31,6 +32,9 @@
                 <div>
                     <h1 class="text-xl sm:text-2xl font-bold text-gray-900">CS_Supplies - Córdoba</h1>
                     <p class="text-xs sm:text-sm text-gray-500" id="counterText">Cargando inventario...</p>
+                    <p class="text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200/80 rounded-md px-2 py-0.5 mt-1 inline-block">
+                        Los precios están en Dólares, cotización: <strong id="dolarBlueRate">cargando...</strong>
+                    </p>
                 </div>
             </div>
             
@@ -282,7 +286,7 @@
         let activeTab = 'M';
         let selectedContinent = null;
         let selectedCountry = null;
-        let expandedContinents = new Set(['América', 'Europa']);
+        let expandedContinents = new Set();
         let currentPage = 1;
         let itemsPerPage = 24;
 
@@ -904,6 +908,24 @@
         });
 
         // Iniciar al cargar la página
+        async function loadDolarBlue() {
+            const rateEl = document.getElementById('dolarBlueRate');
+            try {
+                const res = await fetch('https://dolarapi.com/v1/dolares/blue');
+                if (!res.ok) throw new Error('Error al consultar cotización');
+                const data = await res.json();
+                if (data && data.venta) {
+                    rateEl.textContent = `$${Number(data.venta).toLocaleString('es-AR')} (Blue vendedor)`;
+                } else {
+                    rateEl.textContent = 'Consultar';
+                }
+            } catch (e) {
+                console.warn('No se pudo obtener Dólar Blue:', e);
+                rateEl.textContent = 'Consultar';
+            }
+        }
+
+        loadDolarBlue();
         loadStock();
     </script>
 </body>
