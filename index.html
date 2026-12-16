@@ -822,9 +822,9 @@
                 const precioMostrar = getPrecio(item);
                 const geo = getGeoInfo(item);
 
-                // Construir ruta de imagen: img/000001.png (6 dígitos rellenos con ceros a la izquierda)
+                // Construir ruta de imagen: img/000001.webp (6 dígitos rellenos con ceros a la izquierda)
                 const nroFormateado = String(nro).trim().padStart(6, '0');
-                const rutaImagen = `img/${nroFormateado}.png`;
+                const rutaImagen = `img/${nroFormateado}.webp`;
 
                 // Mensaje prearmado para consultar por WhatsApp
                 const whatsappMsg = encodeURIComponent(`Hola! Me interesa el lote #${nro} (${descripcion}) que vi en el catálogo.`);
