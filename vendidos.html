@@ -379,7 +379,7 @@
             list.forEach(item => {
                 const nro = item["Nro"] ?? '';
                 const nroFormateado = String(nro).trim().padStart(6, '0');
-                const rutaImagen = `img/${nroFormateado}.png`;
+                const rutaImagen = `img/${nroFormateado}.webp`;
                 const descKey = allColumns.find(k => k.toLowerCase().startsWith('descripci'));
                 const desc = descKey ? (item[descKey] || '') : '';
 
